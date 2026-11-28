@@ -7,9 +7,9 @@
     }
   },
   "forecast_policy": "Last pre-game freeze per event per model version. No retrospectively generated forecast is graded.",
-  "forecasts": 238,
-  "generated_at": "2026-11-28T00:14:53.864433+00:00",
-  "last_successful_refresh": "2026-11-27T23:27:46+00:00",
+  "forecasts": 248,
+  "generated_at": "2026-11-28T22:36:39.580269+00:00",
+  "last_successful_refresh": "2026-11-28T22:08:59+00:00",
   "project": "lucksociety-nfl-dashboard",
   "recent_by_version": {
     "nfl-v6": {
