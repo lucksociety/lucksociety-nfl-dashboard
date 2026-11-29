@@ -1,13 +1,13 @@
 {
   "settled_by_model_and_market": {
     "nfl-v6 / confidence-first-calibration-stress-v2 / spreads": {
-      "n": 13,
-      "wins": 8,
-      "win_rate": 0.6153846153846154,
-      "mean_probability": 0.7052484615384615,
-      "brier": 0.24634572968461538,
-      "log_loss": 0.7004450095470564,
-      "flat_cost_roi": -0.037720691998057755,
+      "n": 17,
+      "wins": 12,
+      "win_rate": 0.7058823529411765,
+      "mean_probability": 0.7278529411764706,
+      "brier": 0.20031844982352942,
+      "log_loss": 0.5900604419501622,
+      "flat_cost_roi": 0.06583462843718858,
       "reliability": [
         {
           "lower_exclusive": 0.5,
@@ -19,9 +19,9 @@
         {
           "lower_exclusive": 0.6,
           "upper_inclusive": 0.7,
-          "n": 6,
-          "mean_probability": 0.6421016666666667,
-          "win_rate": 0.5
+          "n": 7,
+          "mean_probability": 0.6388685714285715,
+          "win_rate": 0.5714285714285714
         },
         {
           "lower_exclusive": 0.7,
@@ -33,9 +33,9 @@
         {
           "lower_exclusive": 0.8,
           "upper_inclusive": 0.9,
-          "n": 3,
-          "mean_probability": 0.84322,
-          "win_rate": 0.6666666666666666
+          "n": 6,
+          "mean_probability": 0.8525766666666666,
+          "win_rate": 0.8333333333333334
         }
       ],
       "calibration_status": "monitor_only_no_automatic_probability_changes",
@@ -46,13 +46,13 @@
       }
     },
     "nfl-v6 / confidence-first-calibration-stress-v2 / totals": {
-      "n": 2,
-      "wins": 2,
+      "n": 3,
+      "wins": 3,
       "win_rate": 1,
-      "mean_probability": 0.7167950000000001,
-      "brier": 0.08725015625,
-      "log_loss": 0.3398687588625078,
-      "flat_cost_roi": 0.520145967774781,
+      "mean_probability": 0.7670333333333333,
+      "brier": 0.06401797086666666,
+      "log_loss": 0.27395525252501884,
+      "flat_cost_roi": 0.4116521877739769,
       "reliability": [
         {
           "lower_exclusive": 0.6,
@@ -64,8 +64,8 @@
         {
           "lower_exclusive": 0.8,
           "upper_inclusive": 0.9,
-          "n": 1,
-          "mean_probability": 0.80073,
+          "n": 2,
+          "mean_probability": 0.83412,
           "win_rate": 1
         }
       ],
@@ -78,23 +78,23 @@
     }
   },
   "model_vs_market": {
-    "n": 19,
-    "model_log_loss": 0.6256366311508956,
-    "market_log_loss": 0.6581688856686767,
-    "log_loss_diff": -0.032532254517781085,
-    "log_loss_diff_se": 0.05046382228652461,
-    "model_accuracy": 0.47368421052631576,
-    "market_accuracy": 0.631578947368421,
+    "n": 25,
+    "model_log_loss": 0.5772624724186411,
+    "market_log_loss": 0.5674960800881794,
+    "log_loss_diff": 0.009766392330461723,
+    "log_loss_diff_se": 0.042717305310239664,
+    "model_accuracy": 0.6,
+    "market_accuracy": 0.72,
     "disagree_over_5pts": {
-      "n": 14,
-      "model_side_won": 0.42857142857142855,
-      "model_said": 0.3905092857142857,
-      "market_said": 0.27999999999999997
+      "n": 18,
+      "model_side_won": 0.3333333333333333,
+      "model_said": 0.39285555555555557,
+      "market_said": 0.2761111111111111
     },
     "verdict": "too few games to say"
   },
-  "pending_or_ungradable": 0,
+  "pending_or_ungradable": 4,
   "policy": "Delivered primary recommendation only; last pregame publication per event, including NO BET. Not actual trades. No automatic calibration promotion.",
-  "generated_at": "2026-11-28T22:36:40.597188+00:00",
-  "records": 37
+  "generated_at": "2026-11-29T22:54:06.987337+00:00",
+  "records": 57
 }

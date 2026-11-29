@@ -1303,6 +1303,22 @@
   ],
   "source": "data/weeks/2026_w11.json"
  },
+ "2026_12_ATL_MIN": {
+  "label": "H",
+  "scores": [
+   28,
+   14
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
+ "2026_12_BAL_HOU": {
+  "label": "H",
+  "scores": [
+   26,
+   23
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
  "2026_12_CHI_DET": {
   "label": "A",
   "scores": [
@@ -1335,11 +1351,43 @@
   ],
   "source": "data/weeks/2026_w12.json"
  },
+ "2026_12_NO_CIN": {
+  "label": "H",
+  "scores": [
+   19,
+   9
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
+ "2026_12_NYG_IND": {
+  "label": "A",
+  "scores": [
+   30,
+   34
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
+ "2026_12_NYJ_MIA": {
+  "label": "A",
+  "scores": [
+   12,
+   23
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
  "2026_12_PHI_DAL": {
   "label": "A",
   "scores": [
    38,
    39
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
+ "2026_12_TEN_JAX": {
+  "label": "H",
+  "scores": [
+   37,
+   20
   ],
   "source": "data/weeks/2026_w12.json"
  }
