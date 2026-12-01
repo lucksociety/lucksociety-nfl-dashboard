@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import numpy as np
 from . import availability as av
-from .model import VERSION,SIMS,Ratings,walk_forward,residuals_before,residual_context_before,forecast,digest,evaluate,phase
+from .model import VERSION,SIMS,Ratings,walk_forward,residuals_before,residual_context_before,forecast,digest,phase
 from .sources import UTC,ET,ESPN,get_json,instant,daily_schedule,polymarket_inventory,history as refresh_history
 ROOT=Path(__file__).resolve().parent
 OUT=Path('out/cbb')
@@ -18,6 +18,24 @@ def write(path,data):
 
 def history(now):
     return refresh_history(now,ROOT/'data')
+
+
+def validation_snapshot():
+    """Read historical diagnostics only; daily learning owns costly replays.
+
+    This cache never supplies ratings, residuals, availability, simulations or
+    prices to a live prediction. A missing/older report leaves diagnostics empty.
+    """
+    path=ROOT/'data/daily-report.json'
+    source={'path':'cbb/data/daily-report.json','status':'unavailable','matches_forecast_version':False}
+    try:
+        report=json.loads(path.read_text())
+        if not isinstance(report,dict):return {},source
+        source.update(version=report.get('version'),generated_at=report.get('generated_at'))
+        valid=report.get('version')==VERSION and isinstance(report.get('chronological_holdouts'),dict)
+        source.update(status='daily_historical_snapshot'if valid else'awaiting_matching_daily_diagnostics',matches_forecast_version=valid)
+        return report['chronological_holdouts']if valid else{},source
+    except (OSError,ValueError,TypeError):return {},source
 
 
 def make_forecasts(date,now=None):
@@ -91,9 +109,10 @@ def make_forecasts(date,now=None):
         except ValueError as e:row.update(state='unmodeled',reason=str(e))
     snapshot['forecasts']=[r['prediction'] for r in rows if r['state']=='forecast']
     snapshot['frozen_at']=frozen_at=dt.datetime.now(UTC).isoformat();h=digest(snapshot)
+    diagnostics,diagnostic_source=validation_snapshot()
     result={'version':VERSION,'date':date,'frozen_at':frozen_at,'sha256':h,'snapshot':snapshot,'rows':rows,
-            'validation_scope':'Rating and calibrated error baseline; role correction evaluated separately in rotation-confirmation.json',
-            'validation':{'2026':evaluate(residual_rows,2026),'2027':evaluate(residual_rows,2027)}}
+            'validation_scope':'Daily historical baseline diagnostics at the stated source timestamp; not recomputed by this live request. Role correction evaluated separately.',
+            'validation':diagnostics,'validation_source':diagnostic_source}
     write(OUT/'frozen.json',result)
     np.savez_compressed(OUT/'simulations.npz',**arrays)
     return result
