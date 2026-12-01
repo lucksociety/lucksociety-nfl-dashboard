@@ -22,3 +22,8 @@ def test_missing_or_bad_diagnostics_do_not_block_live_prediction(monkeypatch,tmp
     for content in ['not json','[]','null','{"version":"current"}']:
         (tmp_path/'data/daily-report.json').write_text(content)
         assert run.validation_snapshot()[0]=={}
+    bad={'version':run.VERSION,'generated_at':float('nan'),'chronological_holdouts':{'brier':float('nan')}}
+    (tmp_path/'data/daily-report.json').write_text(json.dumps(bad))
+    metrics,source=run.validation_snapshot()
+    assert metrics=={}
+    json.dumps(source,allow_nan=False)

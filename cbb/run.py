@@ -31,8 +31,13 @@ def validation_snapshot():
     try:
         report=json.loads(path.read_text())
         if not isinstance(report,dict):return {},source
-        source.update(version=report.get('version'),generated_at=report.get('generated_at'))
+        source.update(version=report.get('version')if isinstance(report.get('version'),str)else None,
+                      generated_at=report.get('generated_at')if isinstance(report.get('generated_at'),str)else None)
         valid=report.get('version')==VERSION and isinstance(report.get('chronological_holdouts'),dict)
+        if valid:
+            # json.loads accepts NaN by default; optional diagnostics must never
+            # make the strict live forecast serializer fail later.
+            json.dumps(report['chronological_holdouts'],allow_nan=False)
         source.update(status='daily_historical_snapshot'if valid else'awaiting_matching_daily_diagnostics',matches_forecast_version=valid)
         return report['chronological_holdouts']if valid else{},source
     except (OSError,ValueError,TypeError):return {},source
