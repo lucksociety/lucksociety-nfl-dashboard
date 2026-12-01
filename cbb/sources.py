@@ -3,6 +3,8 @@ import concurrent.futures
 import datetime as dt
 import io
 import json
+import time
+import uuid
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -51,10 +53,23 @@ def download_frame(kind,year,root,refresh=False):
     path=root/file
     if refresh or not path.exists():
         tag='espn_mens_college_basketball_'+('team_boxscores'if kind=='team'else'schedules')
-        req=urllib.request.Request(RELEASE+tag+'/'+file,headers={'User-Agent':'LuckSociety-CBB/1.0'})
-        with urllib.request.urlopen(req,timeout=60)as r:raw=r.read()
+        base=RELEASE+tag+'/'+file
+        for attempt in range(3):
+            # Mutable release assets may return a cached, expired JWT redirect.
+            # Refresh the original public URL, not the expired signed target.
+            url=base+'?refresh='+uuid.uuid4().hex
+            req=urllib.request.Request(url,headers={'User-Agent':'LuckSociety-CBB/1.0','Cache-Control':'no-cache'})
+            try:
+                with urllib.request.urlopen(req,timeout=60)as r:raw=r.read()
+                break
+            except urllib.error.HTTPError as e:
+                if e.code not in (401,403,408,429,500,502,503,504,618)or attempt==2:raise
+            except (TimeoutError,urllib.error.URLError):
+                if attempt==2:raise
+            time.sleep(attempt+1)
         # Validate the download before replacing a usable historical cache.
-        frame=pd.read_parquet(io.BytesIO(raw),columns=columns);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(raw)
+        frame=pd.read_parquet(io.BytesIO(raw),columns=columns);path.parent.mkdir(parents=True,exist_ok=True)
+        temporary=path.with_suffix('.part');temporary.write_bytes(raw);temporary.replace(path)
         return frame
     return pd.read_parquet(path,columns=columns)
 
