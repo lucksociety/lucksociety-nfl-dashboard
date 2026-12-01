@@ -1,12 +1,12 @@
 {
   "policy": "Last successfully delivered pregame card per game and version, including NO BET; recommendations, not actual user wagers",
   "publications": 196,
-  "settled_forecasts": 187,
-  "settled_bets": 38,
-  "winner_accuracy": 0.732620320855615,
-  "winner_brier": 0.17380410121687462,
-  "bet_win_rate": 0.47368421052631576,
-  "bet_roi": -0.11462397711401355,
+  "settled_forecasts": 195,
+  "settled_bets": 39,
+  "winner_accuracy": 0.7435897435897436,
+  "winner_brier": 0.16946277705726495,
+  "bet_win_rate": 0.46153846153846156,
+  "bet_roi": -0.13927488691028372,
   "calibration": "Monitor only; require independent holdout evidence before changing the frozen protocol",
   "settled": [
     {
@@ -1076,7 +1076,7 @@
       "rotation_status": "legacy",
       "winner_correct": true,
       "brier": 0.007185387777777776,
-      "log_loss": 0.08857623710844338,
+      "log_loss": 0.0885762371084434,
       "score_mae_per_team": 5.1205,
       "total_mae": 10.240999999999985,
       "margin_mae": 8.623000000000005
@@ -3000,6 +3000,134 @@
       "score_mae_per_team": 17.936500000000002,
       "total_mae": 4.3729999999999905,
       "margin_mae": 35.873000000000005
+    },
+    {
+      "game_id": "401919737",
+      "version": "cbb-1.2.0",
+      "publication_key": "37e53b7943bc74b16f86ab0c36f27fc3578256fad52525bbcce684f01c2ef964",
+      "actual": [
+        85,
+        81
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.0436977216,
+      "log_loss": 0.23450788139325954,
+      "score_mae_per_team": 13.256999999999998,
+      "total_mae": 26.51400000000001,
+      "margin_mae": 6.11999999999999
+    },
+    {
+      "game_id": "401911280",
+      "version": "cbb-1.2.0",
+      "publication_key": "522b4eb57cf44c025d864cb1ec0028aab0865d4327fca66e199eee8496c9d9fe",
+      "actual": [
+        76,
+        70
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.08958049000000001,
+      "log_loss": 0.35567544360564884,
+      "score_mae_per_team": 2.875,
+      "total_mae": 5.75,
+      "margin_mae": 0.6620000000000061
+    },
+    {
+      "game_id": "401919034",
+      "version": "cbb-1.2.0",
+      "publication_key": "ae3393aa83b1a40cd6991ce7940b78ba9eccab1587a0c4cf41f158d7aa03b7a7",
+      "actual": [
+        97,
+        70
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.022920950677777763,
+      "log_loss": 0.16416341818328958,
+      "score_mae_per_team": 8.602000000000004,
+      "total_mae": 17.204000000000008,
+      "margin_mae": 14.286000000000001
+    },
+    {
+      "game_id": "401924954",
+      "version": "cbb-1.2.0",
+      "publication_key": "08dca86b532ce59265f823d0a233988a276cbc1b10bb80e626a07d08c0a0cd7f",
+      "actual": [
+        80,
+        65
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.023201382400000005,
+      "log_loss": 0.1652520728984322,
+      "score_mae_per_team": 2.5139999999999993,
+      "total_mae": 5.027999999999992,
+      "margin_mae": 2.3640000000000043
+    },
+    {
+      "game_id": "401921735",
+      "version": "cbb-1.2.0",
+      "publication_key": "8bcc4520f0e9d939e8bc84099c0de0527f7cb5b4bee7e14016fecb8610a15acb",
+      "actual": [
+        72,
+        57
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.06362165444444444,
+      "log_loss": 0.290664292630987,
+      "score_mae_per_team": 8.823500000000003,
+      "total_mae": 17.64699999999999,
+      "margin_mae": 6.608999999999995
+    },
+    {
+      "game_id": "401925881",
+      "version": "cbb-1.2.0",
+      "publication_key": "9a5e145e9cd6f6da8f07e02204e8d94d1a5205dc8d52b37d3f16922045eb5ea6",
+      "actual": [
+        72,
+        84
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.24695267654444447,
+      "log_loss": 0.6870524578387656,
+      "score_mae_per_team": 6.1684999999999945,
+      "total_mae": 4.076999999999998,
+      "margin_mae": 12.336999999999989
+    },
+    {
+      "game_id": "401927383",
+      "version": "cbb-1.2.0",
+      "publication_key": "63965e04ac73fa0f53f9f3b3cc133a7994b8ae696b91634ef55da7f9c06a8891",
+      "actual": [
+        76,
+        72
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.05328864454444442,
+      "log_loss": 0.2624606024411779,
+      "score_mae_per_team": 7.280999999999999,
+      "total_mae": 14.562000000000012,
+      "margin_mae": 5.227999999999994
+    },
+    {
+      "game_id": "401926789",
+      "version": "cbb-1.2.0",
+      "publication_key": "f361a33f7a505fbd2568d92392e8c91715514127b41aa15ff986879e933af45d",
+      "actual": [
+        70,
+        54
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.0006110783999999982,
+      "log_loss": 0.02503066972524622,
+      "score_mae_per_team": 15.232500000000002,
+      "total_mae": 30.465000000000003,
+      "margin_mae": 8.079000000000008
     }
   ],
   "bets": [
@@ -3838,12 +3966,39 @@
       "probability": 0.5736433333333333,
       "cost": 0.442255,
       "profit": -0.442255
+    },
+    {
+      "game_id": "401925881",
+      "version": "cbb-1.2.0",
+      "publication_key": "9a5e145e9cd6f6da8f07e02204e8d94d1a5205dc8d52b37d3f16922045eb5ea6",
+      "actual": [
+        72,
+        84
+      ],
+      "rotation_status": "adjusted",
+      "winner_correct": true,
+      "brier": 0.4990574735999999,
+      "log_loss": 0.6870524578387656,
+      "score_mae_per_team": 6.1684999999999945,
+      "total_mae": 4.076999999999998,
+      "margin_mae": 12.336999999999989,
+      "kind": "spread",
+      "label": "South Dakota Coyotes +6.5",
+      "won": false,
+      "probability": 0.70644,
+      "cost": 0.582255,
+      "profit": -0.582255
     }
   ],
   "identity_gaps": [],
-  "score_mae_per_team": 9.68973796791444,
-  "margin_mae": 13.863347593582887,
-  "total_mae": 13.026053475935829,
+  "score_mae_per_team": 9.624279487179487,
+  "margin_mae": 13.580158974358973,
+  "total_mae": 13.113430769230767,
+  "rotation_evaluation": {
+    "teams": 16,
+    "misallocated_minutes_per_team": 41.72841081103384,
+    "baseline_misallocated_minutes_per_team": 66.07544805264554
+  },
   "settled_by_version": {
     "cbb-1.0.0": {
       "n": 86,
@@ -3858,9 +4013,22 @@
       "score_mae_per_team": 9.341772277227722,
       "margin_mae": 12.60158415841584,
       "total_mae": 13.458891089108908
+    },
+    "cbb-1.2.0": {
+      "n": 8,
+      "winner_accuracy": 1.0,
+      "score_mae_per_team": 8.0941875,
+      "margin_mae": 6.9606249999999985,
+      "total_mae": 15.155875000000002
     }
   },
   "scores_by_rotation_status": {
+    "adjusted": {
+      "n": 8,
+      "score_mae_per_team": 8.0941875,
+      "margin_mae": 6.9606249999999985,
+      "total_mae": 15.155875000000002
+    },
     "legacy": {
       "n": 187,
       "score_mae_per_team": 9.68973796791444,
@@ -3868,28 +4036,28 @@
       "total_mae": 13.026053475935829
     }
   },
-  "generated_at": "2026-12-01T00:19:29.627543+00:00",
-  "version": "cbb-1.2.0",
-  "training_results": 26675,
+  "generated_at": "2026-12-01T16:16:53.500040+00:00",
+  "version": "cbb-1.2.1",
+  "training_results": 26688,
   "chronological_holdouts_scope": "Rating and calibrated error baseline without the role correction",
   "chronological_holdouts": {
     "2026": {
       "games": 6192,
-      "winner_brier": 0.18054880646398577,
-      "winner_log_loss": 0.533223877593342,
-      "winner_accuracy": 0.7228682170542635,
-      "margin_mae": 10.917728803294578,
-      "total_mae": 13.9949432735788,
-      "margin_interval80_coverage": 0.8131459948320413
+      "winner_brier": 0.18044061415939905,
+      "winner_log_loss": 0.5330149746517545,
+      "winner_accuracy": 0.7227067183462532,
+      "margin_mae": 10.91634387112405,
+      "total_mae": 13.99956609334628,
+      "margin_interval80_coverage": 0.8116925064599483
     },
     "2027": {
-      "games": 1561,
-      "winner_brier": 0.1564990947309418,
-      "winner_log_loss": 0.47235313038428156,
-      "winner_accuracy": 0.766175528507367,
-      "margin_mae": 14.226146220371534,
-      "total_mae": 14.413573830877649,
-      "margin_interval80_coverage": 0.7994875080076874
+      "games": 1573,
+      "winner_brier": 0.1556531257946598,
+      "winner_log_loss": 0.4699303469754504,
+      "winner_accuracy": 0.7666878575969485,
+      "margin_mae": 14.257739351557522,
+      "total_mae": 14.412203115066756,
+      "margin_interval80_coverage": 0.8016528925619835
     }
   }
 }
