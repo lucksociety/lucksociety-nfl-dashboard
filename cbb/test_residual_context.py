@@ -1,7 +1,24 @@
 import datetime as dt
 import numpy as np
 import pytest
-from cbb.model import matchup_weights,residual_context_before,residuals_before,simulate
+from cbb.model import matchup_weights,residual_context_before,residuals_before,simulate,phase
+
+def test_phase_uses_the_requested_eastern_game_day_at_month_boundary():
+    assert phase('2026-12-01T01:00Z')=='opening' # South Dakota's Nov30 8 PM ET game
+    assert phase('2026-12-01T04:59:59Z')=='opening'
+    assert phase('2026-12-01T05:00:00Z')=='established'
+    assert phase('2026-12-01T00:00:00-05:00')=='established'
+    assert phase('2026-12-01')=='established'
+    assert phase('2026-11-30')=='opening'
+    assert phase('2026-11-01T03:59:59Z')=='established'
+    assert phase('2026-11-01T04:00:00Z')=='opening'
+
+def test_month_boundary_preserves_errors_and_context_alignment():
+    rows=[{'date':'2025-12-01T01:00Z','phase':phase('2025-12-01T01:00Z'),'mu':[75,70],'actual':[83,71]},
+          {'date':'2025-12-01T19:00Z','phase':phase('2025-12-01T19:00Z'),'mu':[80,65],'actual':[75,67]}]
+    cutoff=dt.datetime(2026,11,30,20,tzinfo=dt.timezone.utc)
+    assert residuals_before(rows,cutoff,'opening').tolist()==[[8,1]]
+    assert residual_context_before(rows,cutoff,'opening').tolist()==[[75,70]]
 
 def test_context_and_errors_have_identical_strict_cutoffs():
     rows=[dict(date='2026-11-01T00:00:00Z',phase='opening',mu=[70,60],actual=[75,62]),

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [cbb/site.py, .github/workflows/cbb-site.yml]
+    paths: [cbb/site.py, cbb/model.py, cbb/run.py, cbb/sources.py, cbb/rotation.py, cbb/data/rotation-model.json, .github/workflows/cbb-site.yml]
 permissions:
   contents: write
 concurrency:

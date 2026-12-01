@@ -6,13 +6,16 @@ import numpy as np
 from scipy import sparse
 from scipy.sparse.linalg import spsolve
 from cfb.model import digest
-from .sources import instant,season_for
-VERSION='cbb-1.2.0'
+from .sources import instant,season_for,ET
+VERSION='cbb-1.2.1'
 SIMS=300_000
 
 
 def phase(date):
-    return 'opening'if instant(date).month==11 else'established'
+    # The slate and availability protocol use America/New_York dates. A Nov 30
+    # evening game is Dec 1 in UTC and must not jump into December's error pool.
+    day=dt.date.fromisoformat(date)if isinstance(date,str)and len(date)==10 else instant(date).astimezone(ET).date()
+    return 'opening'if day.month==11 else'established'
 
 
 class Ratings:
