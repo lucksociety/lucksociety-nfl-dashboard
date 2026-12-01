@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshed_at": "2026-11-29T20:54:30.518441+00:00",
+  "refreshed_at": "2026-12-01T03:11:26.295975+00:00",
   "bouts": [
     {
       "id": "espn:211998",
@@ -725,6 +725,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/401053694/competitions/401873452?lang=en&region=us"
     },
     {
+      "id": "espn:401679180",
+      "date": "2018-01-19T05:00:00+00:00",
+      "event": "Northwest League of Combat Sambo: 2018 Welterweight Grand Prix Semifinals",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5077647",
+        "5212599"
+      ],
+      "names": [
+        "Taymuraz Guriev",
+        "Anvarbek Daniyalbekov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046943/competitions/401679180?lang=en&region=us"
+    },
+    {
       "id": "espn:401879434",
       "date": "2018-02-19T17:00:00+00:00",
       "event": "The King Fighting Championship: Fedorov vs. Yao",
@@ -742,6 +761,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600028239/competitions/401879434?lang=en&region=us"
+    },
+    {
+      "id": "espn:401679181",
+      "date": "2018-02-23T05:00:00+00:00",
+      "event": "Northwest League of Combat Sambo: 2018 Welterweight Grand Prix Final",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5212599",
+        "5215621"
+      ],
+      "names": [
+        "Anvarbek Daniyalbekov",
+        "Kishvar Khudoyerov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046944/competitions/401679181?lang=en&region=us"
     },
     {
       "id": "espn:401498579",
@@ -2302,6 +2340,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600019378/competitions/401648954?lang=en&region=us"
     },
     {
+      "id": "espn:401679182",
+      "date": "2021-08-14T04:00:00+00:00",
+      "event": "RCC: Intro 15",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5212599",
+        "5215620"
+      ],
+      "names": [
+        "Anvarbek Daniyalbekov",
+        "Rustam Amirmetov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600024450/competitions/401679182?lang=en&region=us"
+    },
+    {
       "id": "espn:401801818",
       "date": "2021-08-14T18:00:00+00:00",
       "event": "Imperium MMA Pro 15",
@@ -3290,6 +3347,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600036532/competitions/401752413?lang=en&region=us"
     },
     {
+      "id": "espn:401679183",
+      "date": "2022-12-27T05:00:00+00:00",
+      "event": "Velikoross: Velikoross 2",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5212599",
+        "5215619"
+      ],
+      "names": [
+        "Anvarbek Daniyalbekov",
+        "Bekten Zheenbekov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046945/competitions/401679183?lang=en&region=us"
+    },
+    {
       "id": "espn:401677164",
       "date": "2023-01-22T05:00:00+00:00",
       "event": "Hexagone MMA 6",
@@ -3480,6 +3556,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600027448/competitions/401524703?lang=en&region=us"
     },
     {
+      "id": "espn:401679184",
+      "date": "2023-03-17T04:00:00+00:00",
+      "event": "North-West Power Alliance: Storm on the Neva",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5211225",
+        "5212599"
+      ],
+      "names": [
+        "Andrey Pulyaev",
+        "Anvarbek Daniyalbekov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046946/competitions/401679184?lang=en&region=us"
+    },
+    {
       "id": "espn:401935770",
       "date": "2023-03-18T12:00:00+00:00",
       "event": "UAE Warriors 39",
@@ -3668,6 +3763,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600039933/competitions/401613935?lang=en&region=us"
+    },
+    {
+      "id": "espn:401679185",
+      "date": "2023-05-25T04:00:00+00:00",
+      "event": "ACA YE 35: ACA Young Eagles 35",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5122779",
+        "5212599"
+      ],
+      "names": [
+        "Yakub Kediev",
+        "Anvarbek Daniyalbekov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/absolute/events/600046947/competitions/401679185?lang=en&region=us"
     },
     {
       "id": "espn:401793726",
@@ -4088,6 +4202,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046058/competitions/401673791?lang=en&region=us"
     },
     {
+      "id": "espn:401679186",
+      "date": "2023-10-14T04:00:00+00:00",
+      "event": "North-West Power Alliance: Storm on the Neva - Judgment Day",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5212599",
+        "5215623"
+      ],
+      "names": [
+        "Anvarbek Daniyalbekov",
+        "Evgeny Belov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046948/competitions/401679186?lang=en&region=us"
+    },
+    {
       "id": "espn:401873456",
       "date": "2023-10-14T04:00:00+00:00",
       "event": "Carelia Fight 17",
@@ -4276,6 +4409,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600030035/competitions/401526849?lang=en&region=us"
+    },
+    {
+      "id": "espn:401679187",
+      "date": "2023-12-15T05:00:00+00:00",
+      "event": "ACA YE 43: ACA Young Eagles 43",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5212599",
+        "5215622"
+      ],
+      "names": [
+        "Anvarbek Daniyalbekov",
+        "Shamil Tsakuev"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/absolute/events/600046949/competitions/401679187?lang=en&region=us"
     },
     {
       "id": "espn:401801825",
