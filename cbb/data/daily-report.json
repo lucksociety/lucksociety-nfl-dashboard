@@ -1,6 +1,6 @@
 {
   "policy": "Last successfully delivered pregame card per game and version, including NO BET; recommendations, not actual user wagers",
-  "publications": 187,
+  "publications": 196,
   "settled_forecasts": 187,
   "settled_bets": 38,
   "winner_accuracy": 0.732620320855615,
@@ -1076,7 +1076,7 @@
       "rotation_status": "legacy",
       "winner_correct": true,
       "brier": 0.007185387777777776,
-      "log_loss": 0.0885762371084434,
+      "log_loss": 0.08857623710844338,
       "score_mae_per_team": 5.1205,
       "total_mae": 10.240999999999985,
       "margin_mae": 8.623000000000005
@@ -3868,9 +3868,9 @@
       "total_mae": 13.026053475935829
     }
   },
-  "generated_at": "2026-11-29T19:31:55.465469+00:00",
+  "generated_at": "2026-12-01T00:19:29.627543+00:00",
   "version": "cbb-1.2.0",
-  "training_results": 26624,
+  "training_results": 26675,
   "chronological_holdouts_scope": "Rating and calibrated error baseline without the role correction",
   "chronological_holdouts": {
     "2026": {
@@ -3883,13 +3883,13 @@
       "margin_interval80_coverage": 0.8131459948320413
     },
     "2027": {
-      "games": 1511,
-      "winner_brier": 0.15725655451687634,
-      "winner_log_loss": 0.47438633912065337,
-      "winner_accuracy": 0.7657180675049636,
-      "margin_mae": 14.3202571144937,
-      "total_mae": 14.372738914626078,
-      "margin_interval80_coverage": 0.7948378557246857
+      "games": 1561,
+      "winner_brier": 0.1564990947309418,
+      "winner_log_loss": 0.47235313038428156,
+      "winner_accuracy": 0.766175528507367,
+      "margin_mae": 14.226146220371534,
+      "total_mae": 14.413573830877649,
+      "margin_interval80_coverage": 0.7994875080076874
     }
   }
 }

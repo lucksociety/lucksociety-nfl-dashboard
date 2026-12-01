@@ -13883,5 +13883,3268 @@
     "sent_at": "2026-11-21T14:49:41.759Z",
     "artifact_id": 14711471995,
     "bets": []
+  },
+  {
+    "game": {
+      "id": "401919737",
+      "date": "2026-12-01T01:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "339",
+      "home_name": "Evansville Purple Aces",
+      "home_aliases": [
+        "EVAN",
+        "Evansville",
+        "Evansville Purple Aces"
+      ],
+      "away": "2130",
+      "away_name": "Chicago State Cougars",
+      "away_aliases": [
+        "CHST",
+        "Chicago St",
+        "Chicago State",
+        "Chicago State Cougars"
+      ],
+      "market_id": "1399726",
+      "market_slug": "cbb-chist-evans-2026-11-30",
+      "market_title": "Chicago State Cougars vs. Evansville Purple Aces"
+    },
+    "prediction": {
+      "id": "401919737",
+      "mean": [
+        74.803,
+        64.683
+      ],
+      "score": [
+        75,
+        65
+      ],
+      "home_win": 0.79096,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          -0.257478092933337,
+          -1.6169502433564162
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "339",
+            "players": [
+              {
+                "id": "5313845",
+                "name": "Bryce Quinet",
+                "minutes": 37.81290238744965,
+                "role_minutes": 35.61720049627516,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5239839",
+                "name": "Max Langenfeld",
+                "minutes": 30.96951010620075,
+                "role_minutes": 29.171187110198673,
+                "baseline_minutes": 22.088495575221238,
+                "prior_only": false
+              },
+              {
+                "id": "5313848",
+                "name": "Aaron Gutman",
+                "minutes": 27.116041157222003,
+                "role_minutes": 25.541479589849725,
+                "baseline_minutes": 17.818351187703776,
+                "prior_only": false
+              },
+              {
+                "id": "5460138",
+                "name": "Caden Symons",
+                "minutes": 25.78823640594913,
+                "role_minutes": 24.290777182470137,
+                "baseline_minutes": 18.667908709827667,
+                "prior_only": false
+              },
+              {
+                "id": "5176833",
+                "name": "Makuei Riek",
+                "minutes": 24.545486763298722,
+                "role_minutes": 23.120190943534794,
+                "baseline_minutes": 17.639496972519797,
+                "prior_only": false
+              },
+              {
+                "id": "5314209",
+                "name": "Gustav Winther",
+                "minutes": 22.891637428973073,
+                "role_minutes": 21.56237655711893,
+                "baseline_minutes": 12.72100605496041,
+                "prior_only": false
+              },
+              {
+                "id": "5313846",
+                "name": "James Dyson-Merwe",
+                "minutes": 9.989249979326882,
+                "role_minutes": 9.409198893951785,
+                "baseline_minutes": 14.040055891942245,
+                "prior_only": false
+              },
+              {
+                "id": "4433286",
+                "name": "AJ Casey",
+                "minutes": 6.0460006379133135,
+                "role_minutes": 5.694924306911688,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5460132",
+                "name": "Rafayel Masumyan",
+                "minutes": 5.315944288903852,
+                "role_minutes": null,
+                "baseline_minutes": 10.060549604098743,
+                "prior_only": true
+              },
+              {
+                "id": "5460134",
+                "name": "Junior Kemm",
+                "minutes": 4.354349033088801,
+                "role_minutes": 4.101502734520611,
+                "baseline_minutes": 3.6441546343735447,
+                "prior_only": false
+              },
+              {
+                "id": "5460136",
+                "name": "Yannick Pinas",
+                "minutes": 3.908991033773966,
+                "role_minutes": 3.6820055747500544,
+                "baseline_minutes": 2.112715416860736,
+                "prior_only": false
+              },
+              {
+                "id": "5460133",
+                "name": "Luke Ellspermann",
+                "minutes": 0.3366764716305773,
+                "role_minutes": 0.3171265000917997,
+                "baseline_minutes": 0.5030274802049371,
+                "prior_only": false
+              },
+              {
+                "id": "5460137",
+                "name": "Jake Genschaw",
+                "minutes": 0.31541269447496184,
+                "role_minutes": 0.2970974579807387,
+                "baseline_minutes": 0.3018164881229623,
+                "prior_only": false
+              },
+              {
+                "id": "5460139",
+                "name": "Bryce Renn",
+                "minutes": 0.31541269447496184,
+                "role_minutes": 0.2970974579807387,
+                "baseline_minutes": 0.3018164881229623,
+                "prior_only": false
+              },
+              {
+                "id": "5460135",
+                "name": "David Nejezchleb",
+                "minutes": 0.2941489173193465,
+                "role_minutes": 0.2770684158696777,
+                "baseline_minutes": 0.10060549604098742,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2130",
+            "players": [
+              {
+                "id": "5313920",
+                "name": "Malek Robinson",
+                "minutes": 27.822341057635175,
+                "role_minutes": 25.06356215709889,
+                "baseline_minutes": 37.295081967213115,
+                "prior_only": false
+              },
+              {
+                "id": "5176223",
+                "name": "Will Lovings-Watts",
+                "minutes": 26.492869875222816,
+                "role_minutes": 23.86591730228824,
+                "baseline_minutes": 22.336065573770494,
+                "prior_only": false
+              },
+              {
+                "id": "5241842",
+                "name": "Mike Price",
+                "minutes": 22.78669043374926,
+                "role_minutes": 20.527231366251844,
+                "baseline_minutes": 23.77049180327869,
+                "prior_only": false
+              },
+              {
+                "id": "5181536",
+                "name": "Ben Kalonji",
+                "minutes": 22.393048128342247,
+                "role_minutes": 20.172621437173827,
+                "baseline_minutes": 17.418032786885245,
+                "prior_only": false
+              },
+              {
+                "id": "5243192",
+                "name": "Kameron Foman",
+                "minutes": 16.926619132501482,
+                "role_minutes": 15.248226950354612,
+                "baseline_minutes": 19.05737704918033,
+                "prior_only": false
+              },
+              {
+                "id": "5463670",
+                "name": "Foday Sheriff",
+                "minutes": 16.688948306595364,
+                "role_minutes": 15.034122842232037,
+                "baseline_minutes": 14.139344262295083,
+                "prior_only": false
+              },
+              {
+                "id": "5318081",
+                "name": "Lohan Stephane Djiya",
+                "minutes": 15.043820558526441,
+                "role_minutes": 13.552120968821091,
+                "baseline_minutes": 9.938524590163933,
+                "prior_only": false
+              },
+              {
+                "id": "5463673",
+                "name": "Kaleb Popotte",
+                "minutes": 11.857546048722519,
+                "role_minutes": 10.681787769302822,
+                "baseline_minutes": 5.225409836065573,
+                "prior_only": false
+              },
+              {
+                "id": "5313447",
+                "name": "Armari Carraway",
+                "minutes": 10.435234699940583,
+                "role_minutes": 9.400508497256792,
+                "baseline_minutes": 11.27049180327869,
+                "prior_only": false
+              },
+              {
+                "id": "5312429",
+                "name": "Davius Loury",
+                "minutes": 10.071301247771833,
+                "role_minutes": 9.072661581694097,
+                "baseline_minutes": 10.655737704918034,
+                "prior_only": false
+              },
+              {
+                "id": "5243265",
+                "name": "Jaylen Pazon",
+                "minutes": 5.856357694592988,
+                "role_minutes": 5.275659039207814,
+                "baseline_minutes": 1.94672131147541,
+                "prior_only": false
+              },
+              {
+                "id": "5463671",
+                "name": "Najee Graham",
+                "minutes": 5.837789661319074,
+                "role_minutes": 5.25893215576074,
+                "baseline_minutes": 4.508196721311476,
+                "prior_only": false
+              },
+              {
+                "id": "5317318",
+                "name": "Bryan Akanmu",
+                "minutes": 5.258467023172905,
+                "role_minutes": 4.737053392211963,
+                "baseline_minutes": 7.3770491803278695,
+                "prior_only": false
+              },
+              {
+                "id": "5177742",
+                "name": "Malik Olafioye",
+                "minutes": 1.4371657754010694,
+                "role_minutes": 1.2946607788036932,
+                "baseline_minutes": 13.217213114754099,
+                "prior_only": false
+              },
+              {
+                "id": "5463675",
+                "name": "Lyonel Hodges Jr.",
+                "minutes": 1.0026737967914439,
+                "role_minutes": 0.9032517061421116,
+                "baseline_minutes": 1.0245901639344264,
+                "prior_only": false
+              },
+              {
+                "id": "5463674",
+                "name": "Andre Stanton",
+                "minutes": 0.08912655971479502,
+                "role_minutes": 0.08028904054596549,
+                "baseline_minutes": 0.819672131147541,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          75.55666376300982,
+          64.39380427404043
+        ],
+        "adjusted_targets": [
+          75.29918567007648,
+          62.77685403068402
+        ]
+      },
+      "simulations": 300000,
+      "pace": 65.82589172339326,
+      "efficiency": [
+        114.78259053520492,
+        97.82443137212543
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14149.455112509806,
+      "current_games": {
+        "home": 7,
+        "away": 9
+      },
+      "interval80": [
+        [
+          61,
+          52
+        ],
+        [
+          89,
+          78
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "37e53b7943bc74b16f86ab0c36f27fc3578256fad52525bbcce684f01c2ef964",
+    "sent_at": "2026-11-30T20:26:04.757Z",
+    "artifact_id": 15421315695,
+    "bets": []
+  },
+  {
+    "game": {
+      "id": "401911280",
+      "date": "2026-12-01T00:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "161",
+      "home_name": "Fairleigh Dickinson Knights",
+      "home_aliases": [
+        "FDU",
+        "Fairleigh Dickinson",
+        "Fairleigh Dickinson Knights"
+      ],
+      "away": "2066",
+      "away_name": "Binghamton Bearcats",
+      "away_aliases": [
+        "BING",
+        "Binghamton",
+        "Binghamton Bearcats"
+      ],
+      "market_id": "1399725",
+      "market_slug": "cbb-bing-fairdk-2026-11-30",
+      "market_title": "Binghamton Bearcats vs. Fairleigh Dickinson Knights"
+    },
+    "prediction": {
+      "id": "401911280",
+      "mean": [
+        73.456,
+        66.794
+      ],
+      "score": [
+        73,
+        67
+      ],
+      "home_win": 0.7007,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          -0.6983453747454921,
+          0.4577249418010193
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "161",
+            "players": [
+              {
+                "id": "5107884",
+                "name": "JR Jacobs",
+                "minutes": 26.761050960356204,
+                "role_minutes": 25.076343135829255,
+                "baseline_minutes": 19.871984244214673,
+                "prior_only": false
+              },
+              {
+                "id": "5313937",
+                "name": "David Jevtic",
+                "minutes": 26.756276038247123,
+                "role_minutes": 25.07186881285025,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5312889",
+                "name": "Travis Torain",
+                "minutes": 25.414522925594774,
+                "role_minutes": 23.814584055750064,
+                "baseline_minutes": 20.580994583948794,
+                "prior_only": false
+              },
+              {
+                "id": "5314170",
+                "name": "Bol Agu",
+                "minutes": 21.83333134378245,
+                "role_minutes": 20.458841821496883,
+                "baseline_minutes": 14.67257508616445,
+                "prior_only": false
+              },
+              {
+                "id": "5313936",
+                "name": "Ras Elijah Godbolt",
+                "minutes": 20.65631304389347,
+                "role_minutes": 19.35592120717234,
+                "baseline_minutes": 26.233382570162483,
+                "prior_only": false
+              },
+              {
+                "id": "5241772",
+                "name": "Raysean Johnson",
+                "minutes": 18.38225638944265,
+                "role_minutes": 17.225024888421572,
+                "baseline_minutes": 31.107828655834563,
+                "prior_only": false
+              },
+              {
+                "id": "5460918",
+                "name": "Vophcy Prophete",
+                "minutes": 14.32596005777656,
+                "role_minutes": 13.424087517757469,
+                "baseline_minutes": 11.826686361398327,
+                "prior_only": false
+              },
+              {
+                "id": "5176260",
+                "name": "Pavle Stosic",
+                "minutes": 13.74461329099569,
+                "role_minutes": 12.879338695063703,
+                "baseline_minutes": 11.757754800590842,
+                "prior_only": false
+              },
+              {
+                "id": "5460921",
+                "name": "Diing Maiwen",
+                "minutes": 10.474985376801042,
+                "role_minutes": 9.815546035190552,
+                "baseline_minutes": 6.056129985228951,
+                "prior_only": false
+              },
+              {
+                "id": "5460917",
+                "name": "Austin Ratliff",
+                "minutes": 6.281410034498813,
+                "role_minutes": 5.885971878880078,
+                "baseline_minutes": 4.549483013293944,
+                "prior_only": false
+              },
+              {
+                "id": "5460919",
+                "name": "Devin Wright",
+                "minutes": 5.624858244499886,
+                "role_minutes": 5.270752469266994,
+                "baseline_minutes": 3.860167405219104,
+                "prior_only": false
+              },
+              {
+                "id": "5313934",
+                "name": "Sebastian Haubro",
+                "minutes": 4.297429898174785,
+                "role_minutes": null,
+                "baseline_minutes": 7.0901033973412115,
+                "prior_only": true
+              },
+              {
+                "id": "5313935",
+                "name": "Tyler McQuaid",
+                "minutes": 1.5399123801792987,
+                "role_minutes": 1.4429691607288675,
+                "baseline_minutes": 0.8862629246676514,
+                "prior_only": false
+              },
+              {
+                "id": "5314489",
+                "name": "Danzelle Bullock Coles",
+                "minutes": 1.4969380811975503,
+                "role_minutes": 1.402700253917829,
+                "baseline_minutes": 0.5317577548005908,
+                "prior_only": false
+              },
+              {
+                "id": "5241778",
+                "name": "Andrew Canda",
+                "minutes": 1.2104427546525647,
+                "role_minutes": 1.1342408751775748,
+                "baseline_minutes": 0.5317577548005908,
+                "prior_only": false
+              },
+              {
+                "id": "5460920",
+                "name": "Myles Dickerson",
+                "minutes": 1.1996991799071277,
+                "role_minutes": 1.124173648474815,
+                "baseline_minutes": 0.4431314623338257,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2066",
+            "players": [
+              {
+                "id": "5177097",
+                "name": "Jeremiah Quigley",
+                "minutes": 38.511691347763296,
+                "role_minutes": 36.29484053779289,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5105848",
+                "name": "Demetrius Lilley",
+                "minutes": 30.166185504138657,
+                "role_minutes": 28.42972754998934,
+                "baseline_minutes": 20.826240398588332,
+                "prior_only": false
+              },
+              {
+                "id": "5254337",
+                "name": "Bobby Montgomery Jr.",
+                "minutes": 25.466694864266266,
+                "role_minutes": 24.000753973036193,
+                "baseline_minutes": 15.254307660369525,
+                "prior_only": false
+              },
+              {
+                "id": "5241460",
+                "name": "Dylan Godfrey",
+                "minutes": 20.395717243651855,
+                "role_minutes": 19.221677342801257,
+                "baseline_minutes": 18.725347726800916,
+                "prior_only": false
+              },
+              {
+                "id": "5174812",
+                "name": "Evan Ashe",
+                "minutes": 18.329095496417104,
+                "role_minutes": 17.274016667748185,
+                "baseline_minutes": 8.586257006435542,
+                "prior_only": false
+              },
+              {
+                "id": "5312444",
+                "name": "Jayden Kelsey",
+                "minutes": 16.18312701543163,
+                "role_minutes": 15.251576699761138,
+                "baseline_minutes": 17.263857172514015,
+                "prior_only": false
+              },
+              {
+                "id": "5312447",
+                "name": "Jake Blackburn",
+                "minutes": 15.151619476672225,
+                "role_minutes": 14.279445891619465,
+                "baseline_minutes": 20.734897238945404,
+                "prior_only": false
+              },
+              {
+                "id": "5174932",
+                "name": "KiJan Robinson",
+                "minutes": 14.368972148312816,
+                "role_minutes": 13.541850138588895,
+                "baseline_minutes": 4.384471662860702,
+                "prior_only": false
+              },
+              {
+                "id": "5262128",
+                "name": "Sayerr Senghore",
+                "minutes": 9.279961179118695,
+                "role_minutes": 8.745778214505329,
+                "baseline_minutes": 2.83163794893087,
+                "prior_only": false
+              },
+              {
+                "id": "5174814",
+                "name": "Stephan Snagg",
+                "minutes": 7.353671671740596,
+                "role_minutes": 6.930371826128874,
+                "baseline_minutes": 32.85032177703965,
+                "prior_only": false
+              },
+              {
+                "id": "5240506",
+                "name": "Joul Karram",
+                "minutes": 2.218101875304313,
+                "role_minutes": 2.090421143381569,
+                "baseline_minutes": 4.110442183931908,
+                "prior_only": false
+              },
+              {
+                "id": "4684622",
+                "name": "Jayden Lemond",
+                "minutes": 1.0134741901796942,
+                "role_minutes": 0.9551355142930421,
+                "baseline_minutes": 6.119991696076396,
+                "prior_only": false
+              },
+              {
+                "id": "5457682",
+                "name": "Konstantin Popovic",
+                "minutes": 0.7393672917681042,
+                "role_minutes": 0.6968070477938563,
+                "baseline_minutes": 1.3701473946439693,
+                "prior_only": false
+              },
+              {
+                "id": "5457681",
+                "name": "Kofi Peyton",
+                "minutes": 0.5951005031304254,
+                "role_minutes": 0.5608446970048112,
+                "baseline_minutes": 5.023873780361221,
+                "prior_only": false
+              },
+              {
+                "id": "5241626",
+                "name": "Nevin Ibroci",
+                "minutes": 0.22722019210434427,
+                "role_minutes": 0.2141407024927461,
+                "baseline_minutes": 1.9182063525015571,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          74.68032622529145,
+          64.36318279967988
+        ],
+        "adjusted_targets": [
+          73.98198085054597,
+          64.8209077414809
+        ]
+      },
+      "simulations": 300000,
+      "pace": 64.94550152348285,
+      "efficiency": [
+        114.98922092131154,
+        99.10337327429458
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14173.266342013087,
+      "current_games": {
+        "home": 8,
+        "away": 8
+      },
+      "interval80": [
+        [
+          60,
+          54
+        ],
+        [
+          87,
+          80
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "522b4eb57cf44c025d864cb1ec0028aab0865d4327fca66e199eee8496c9d9fe",
+    "sent_at": "2026-11-30T20:26:04.757Z",
+    "artifact_id": 15421315695,
+    "bets": []
+  },
+  {
+    "game": {
+      "id": "401919034",
+      "date": "2026-12-01T00:30Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "2724",
+      "home_name": "Wichita State Shockers",
+      "home_aliases": [
+        "WICH",
+        "Wichita St",
+        "Wichita State",
+        "Wichita State Shockers"
+      ],
+      "away": "2546",
+      "away_name": "Southeast Missouri State Redhawks",
+      "away_aliases": [
+        "SE Missouri",
+        "SEMO",
+        "Southeast Missouri State",
+        "Southeast Missouri State Redhawks"
+      ],
+      "market_id": "1399724",
+      "market_slug": "cbb-semst-wichst-2026-11-30",
+      "market_title": "Southeast Missouri State Redhawks vs. Wichita State Shockers"
+    },
+    "prediction": {
+      "id": "401919034",
+      "mean": [
+        81.255,
+        68.541
+      ],
+      "score": [
+        81,
+        69
+      ],
+      "home_win": 0.8486033333333334,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          -0.2923853144387722,
+          0.047942572082267126
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2724",
+            "players": [
+              {
+                "id": "5105857",
+                "name": "William Berg",
+                "minutes": 29.872413874078603,
+                "role_minutes": 29.675255942509676,
+                "baseline_minutes": 26.985851212985438,
+                "prior_only": false
+              },
+              {
+                "id": "5181250",
+                "name": "Dillon Battie",
+                "minutes": 28.465094610610237,
+                "role_minutes": 28.277224986180208,
+                "baseline_minutes": 25.23809250556139,
+                "prior_only": false
+              },
+              {
+                "id": "5107508",
+                "name": "Kenyon Giles",
+                "minutes": 26.909897195453507,
+                "role_minutes": 26.732291873963515,
+                "baseline_minutes": 37.94533675337269,
+                "prior_only": false
+              },
+              {
+                "id": "4433512",
+                "name": "Jahari Long",
+                "minutes": 25.835890008383693,
+                "role_minutes": 25.665373134328355,
+                "baseline_minutes": 12.909500938215496,
+                "prior_only": false
+              },
+              {
+                "id": "5314472",
+                "name": "Jordan Frison",
+                "minutes": 21.620773389611905,
+                "role_minutes": 21.478076285240466,
+                "baseline_minutes": 10.758204364567014,
+                "prior_only": false
+              },
+              {
+                "id": "4710354",
+                "name": "Michael Gray Jr.",
+                "minutes": 20.093999056014027,
+                "role_minutes": 19.961378662244332,
+                "baseline_minutes": 28.318404134651615,
+                "prior_only": false
+              },
+              {
+                "id": "5041945",
+                "name": "Bryce Heard",
+                "minutes": 19.86409918508035,
+                "role_minutes": 19.732996130458815,
+                "baseline_minutes": 10.783548616012594,
+                "prior_only": false
+              },
+              {
+                "id": "5125176",
+                "name": "Emmanuel Okorafor",
+                "minutes": 9.905059406455186,
+                "role_minutes": 9.83968601437258,
+                "baseline_minutes": 16.658958188679822,
+                "prior_only": false
+              },
+              {
+                "id": "5106701",
+                "name": "Jaret Valencia",
+                "minutes": 6.7712964159361135,
+                "role_minutes": 6.726605859590934,
+                "baseline_minutes": 4.181418933781687,
+                "prior_only": false
+              },
+              {
+                "id": "5313657",
+                "name": "Pierre Couisnard",
+                "minutes": 5.0332192470304005,
+                "role_minutes": null,
+                "baseline_minutes": 5.767012687427912,
+                "prior_only": true
+              },
+              {
+                "id": "4873115",
+                "name": "TJ Williams",
+                "minutes": 4.651813077422097,
+                "role_minutes": 4.6211111111111105,
+                "baseline_minutes": 14.859669357939255,
+                "prior_only": false
+              },
+              {
+                "id": "5175746",
+                "name": "Joy Ighovodja",
+                "minutes": 0.25166096235152,
+                "role_minutes": 0.24999999999999997,
+                "baseline_minutes": 1.441753171856978,
+                "prior_only": false
+              },
+              {
+                "id": "5175054",
+                "name": "Cyr Malonga",
+                "minutes": 0.22146164686933767,
+                "role_minutes": 0.22,
+                "baseline_minutes": 1.268742791234141,
+                "prior_only": false
+              },
+              {
+                "id": "5458775",
+                "name": "Desmeon Jones",
+                "minutes": 0.18119589289309446,
+                "role_minutes": 0.18000000000000002,
+                "baseline_minutes": 1.0380622837370241,
+                "prior_only": false
+              },
+              {
+                "id": "5254177",
+                "name": "Tyrus Rathan-Mayes",
+                "minutes": 0.1308637004227904,
+                "role_minutes": 0.12999999999999998,
+                "baseline_minutes": 0.7497116493656286,
+                "prior_only": false
+              },
+              {
+                "id": "5313658",
+                "name": "Noah Hill",
+                "minutes": 0.100664384940608,
+                "role_minutes": 0.09999999999999999,
+                "baseline_minutes": 0.5767012687427913,
+                "prior_only": false
+              },
+              {
+                "id": "5106651",
+                "name": "Henry Thengvall",
+                "minutes": 0.09059794644654723,
+                "role_minutes": 0.09000000000000001,
+                "baseline_minutes": 0.5190311418685121,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2546",
+            "players": [
+              {
+                "id": "5177370",
+                "name": "Marqueas Bell",
+                "minutes": 29.623600971747123,
+                "role_minutes": 26.902515199004146,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5462445",
+                "name": "Fontaine Williams Jr.",
+                "minutes": 28.631048177362203,
+                "role_minutes": 26.001133673435366,
+                "baseline_minutes": 21.170960187353632,
+                "prior_only": false
+              },
+              {
+                "id": "5462442",
+                "name": "Alonzo Clawson-Smith",
+                "minutes": 23.740492115263407,
+                "role_minutes": 21.55980127371545,
+                "baseline_minutes": 17.049180327868854,
+                "prior_only": false
+              },
+              {
+                "id": "5462443",
+                "name": "Axton Perry",
+                "minutes": 19.220766505320743,
+                "role_minutes": 17.45523657097129,
+                "baseline_minutes": 13.583138173302109,
+                "prior_only": false
+              },
+              {
+                "id": "5314338",
+                "name": "PJ Farmer",
+                "minutes": 18.50970217296854,
+                "role_minutes": 16.809487290631637,
+                "baseline_minutes": 22.524069737184494,
+                "prior_only": false
+              },
+              {
+                "id": "5462441",
+                "name": "Marcus Eaves",
+                "minutes": 17.31521200364711,
+                "role_minutes": 15.724717415224568,
+                "baseline_minutes": 12.365339578454334,
+                "prior_only": false
+              },
+              {
+                "id": "5462444",
+                "name": "Drew Cooper",
+                "minutes": 17.249123408213343,
+                "role_minutes": 15.664699409822948,
+                "baseline_minutes": 11.80327868852459,
+                "prior_only": false
+              },
+              {
+                "id": "5144381",
+                "name": "Darrion Sutton",
+                "minutes": 16.121945697204087,
+                "role_minutes": 14.641058984361976,
+                "baseline_minutes": 14.707259953161595,
+                "prior_only": false
+              },
+              {
+                "id": "5462446",
+                "name": "Clayton Jewell",
+                "minutes": 13.75744261612929,
+                "role_minutes": 12.493748124437333,
+                "baseline_minutes": 12.084309133489462,
+                "prior_only": false
+              },
+              {
+                "id": "5242134",
+                "name": "Landren Blocker",
+                "minutes": 7.587949846099241,
+                "role_minutes": 6.890956175741612,
+                "baseline_minutes": 29.560239396304972,
+                "prior_only": false
+              },
+              {
+                "id": "5176561",
+                "name": "Kycen Pruett",
+                "minutes": 4.376533653169499,
+                "role_minutes": 3.974525691040646,
+                "baseline_minutes": 2.24824355971897,
+                "prior_only": false
+              },
+              {
+                "id": "5236226",
+                "name": "Trace Sadler",
+                "minutes": 3.7780647056303818,
+                "role_minutes": 3.431029308792638,
+                "baseline_minutes": 2.1545667447306793,
+                "prior_only": false
+              },
+              {
+                "id": "5330038",
+                "name": "Curt Simpson",
+                "minutes": 0.08811812724502348,
+                "role_minutes": 0.08002400720216067,
+                "baseline_minutes": 0.7494145199063232,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          82.02871987822499,
+          66.63218460703568
+        ],
+        "adjusted_targets": [
+          81.73633456378622,
+          66.68012717911795
+        ]
+      },
+      "simulations": 300000,
+      "pace": 70.5483676845694,
+      "efficiency": [
+        116.27302313355523,
+        94.44893878332739
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14105.418262399384,
+      "current_games": {
+        "home": 8,
+        "away": 8
+      },
+      "interval80": [
+        [
+          68,
+          56
+        ],
+        [
+          95,
+          82
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "ae3393aa83b1a40cd6991ce7940b78ba9eccab1587a0c4cf41f158d7aa03b7a7",
+    "sent_at": "2026-11-30T20:26:04.757Z",
+    "artifact_id": 15421315695,
+    "bets": []
+  },
+  {
+    "game": {
+      "id": "401924954",
+      "date": "2026-12-01T01:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "2277",
+      "home_name": "Houston Christian Huskies",
+      "home_aliases": [
+        "HCU",
+        "Hou Christian",
+        "Houston Christian",
+        "Houston Christian Huskies"
+      ],
+      "away": "2710",
+      "away_name": "Western Illinois Leathernecks",
+      "away_aliases": [
+        "W Illinois",
+        "WIU",
+        "Western Illinois",
+        "Western Illinois Leathernecks"
+      ],
+      "market_id": "1399732",
+      "market_slug": "cbb-will-houbap-2026-11-30",
+      "market_title": "Western Illinois Leathernecks vs. Houston Christian Huskies"
+    },
+    "prediction": {
+      "id": "401924954",
+      "mean": [
+        76.304,
+        63.668
+      ],
+      "score": [
+        76,
+        64
+      ],
+      "home_win": 0.84768,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          0.044528407246566135,
+          -0.5402885834297683
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2277",
+            "players": [
+              {
+                "id": "5317514",
+                "name": "Max Alexander",
+                "minutes": 26.05171691807773,
+                "role_minutes": 26.304138549652976,
+                "baseline_minutes": 15.036945421771607,
+                "prior_only": false
+              },
+              {
+                "id": "5176950",
+                "name": "Mambourou Mara",
+                "minutes": 25.77440709477074,
+                "role_minutes": 26.024141801784694,
+                "baseline_minutes": 38.244915974111635,
+                "prior_only": false
+              },
+              {
+                "id": "5242556",
+                "name": "D'Aundre Samuels",
+                "minutes": 22.832227472696005,
+                "role_minutes": 23.053454662031683,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5174558",
+                "name": "Ibrahima Sacko",
+                "minutes": 22.783842544575236,
+                "role_minutes": null,
+                "baseline_minutes": 40,
+                "prior_only": true
+              },
+              {
+                "id": "5176672",
+                "name": "Chris Mubiru",
+                "minutes": 22.049585887055756,
+                "role_minutes": 22.263229865403567,
+                "baseline_minutes": 12.335813310477608,
+                "prior_only": false
+              },
+              {
+                "id": "5177049",
+                "name": "Bubz Alvarez",
+                "minutes": 16.6087757474584,
+                "role_minutes": 16.769702349180054,
+                "baseline_minutes": 11.192722975623408,
+                "prior_only": false
+              },
+              {
+                "id": "5174796",
+                "name": "Kris Keinys",
+                "minutes": 16.57247027262952,
+                "role_minutes": 16.73304510148261,
+                "baseline_minutes": 10.75583963966225,
+                "prior_only": false
+              },
+              {
+                "id": "5174632",
+                "name": "Shawn Simmons II",
+                "minutes": 13.009340131711566,
+                "role_minutes": 13.135390897274934,
+                "baseline_minutes": 7.43140309021483,
+                "prior_only": false
+              },
+              {
+                "id": "5101677",
+                "name": "Jonas Nichols",
+                "minutes": 8.71480732855317,
+                "role_minutes": 8.799247286643258,
+                "baseline_minutes": 6.820819150799232,
+                "prior_only": false
+              },
+              {
+                "id": "5313215",
+                "name": "Aiden Miller",
+                "minutes": 8.476465536760674,
+                "role_minutes": 8.558596141338821,
+                "baseline_minutes": 4.720620945395584,
+                "prior_only": false
+              },
+              {
+                "id": "5314491",
+                "name": "Kam Clark",
+                "minutes": 7.937425474927544,
+                "role_minutes": 8.014333184894936,
+                "baseline_minutes": 4.719743669620562,
+                "prior_only": false
+              },
+              {
+                "id": "5241668",
+                "name": "Esyah Pippa-White",
+                "minutes": 6.544028651913409,
+                "role_minutes": 6.6074353899255565,
+                "baseline_minutes": 6.3843744527255835,
+                "prior_only": false
+              },
+              {
+                "id": "5460739",
+                "name": "Malone Gros",
+                "minutes": 1.7434592555848878,
+                "role_minutes": 1.760352070414083,
+                "baseline_minutes": 1.3966230338356755,
+                "prior_only": false
+              },
+              {
+                "id": "5460740",
+                "name": "Jordan Pape",
+                "minutes": 0.8618236092948022,
+                "role_minutes": 0.8701740348069613,
+                "baseline_minutes": 0.611022577303108,
+                "prior_only": false
+              },
+              {
+                "id": "5460738",
+                "name": "King Anderson",
+                "minutes": 0.03962407399056563,
+                "role_minutes": 0.04000800160032007,
+                "baseline_minutes": 0.3491557584589189,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2710",
+            "players": [
+              {
+                "id": "5314443",
+                "name": "Makai Kvamme",
+                "minutes": 32.9191848923506,
+                "role_minutes": 30.305422773286402,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5174298",
+                "name": "Danny Stephens",
+                "minutes": 29.199485040799523,
+                "role_minutes": 26.88106469881961,
+                "baseline_minutes": 39.228334809833655,
+                "prior_only": false
+              },
+              {
+                "id": "5314439",
+                "name": "Jack Riley",
+                "minutes": 27.77250681607993,
+                "role_minutes": 25.567387627840557,
+                "baseline_minutes": 22.984977868400083,
+                "prior_only": false
+              },
+              {
+                "id": "5462468",
+                "name": "Tayelor Moore",
+                "minutes": 26.32546005068429,
+                "role_minutes": 24.235235445414506,
+                "baseline_minutes": 12.785922298441802,
+                "prior_only": false
+              },
+              {
+                "id": "5462470",
+                "name": "Shay Stephens",
+                "minutes": 20.723445610249385,
+                "role_minutes": 19.078017350415905,
+                "baseline_minutes": 14.868210815616653,
+                "prior_only": false
+              },
+              {
+                "id": "5462466",
+                "name": "Hunter Vaughn",
+                "minutes": 19.183904457745157,
+                "role_minutes": 17.660714775759665,
+                "baseline_minutes": 17.400670230413574,
+                "prior_only": false
+              },
+              {
+                "id": "5462472",
+                "name": "Daivion Traylor",
+                "minutes": 11.138525391531735,
+                "role_minutes": 10.254133635605074,
+                "baseline_minutes": 17.435177394753627,
+                "prior_only": false
+              },
+              {
+                "id": "5260344",
+                "name": "Matthieu Biembongo",
+                "minutes": 10.790204322537857,
+                "role_minutes": 9.933469035578618,
+                "baseline_minutes": 10.203687062517199,
+                "prior_only": false
+              },
+              {
+                "id": "5462469",
+                "name": "Jordan Cain",
+                "minutes": 10.540495875303678,
+                "role_minutes": 9.70358727853514,
+                "baseline_minutes": 7.577274512953707,
+                "prior_only": false
+              },
+              {
+                "id": "5462465",
+                "name": "Davee Flowers",
+                "minutes": 8.067687372179941,
+                "role_minutes": 7.427118180967783,
+                "baseline_minutes": 11.495466322273632,
+                "prior_only": false
+              },
+              {
+                "id": "5462467",
+                "name": "Abdoulaye Konate",
+                "minutes": 3.0226962645862563,
+                "role_minutes": 2.7826961242532473,
+                "baseline_minutes": 3.37681613515306,
+                "prior_only": false
+              },
+              {
+                "id": "5462471",
+                "name": "Isaiah Davis",
+                "minutes": 0.24003054934264365,
+                "role_minutes": 0.22097227802330255,
+                "baseline_minutes": 2.005385382487805,
+                "prior_only": false
+              },
+              {
+                "id": "5462473",
+                "name": "Stefan Higgins",
+                "minutes": 0.07637335660902296,
+                "role_minutes": 0.07030936118923262,
+                "baseline_minutes": 0.6380771671552107,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          76.6830511856702,
+          62.28262503836208
+        ],
+        "adjusted_targets": [
+          76.72757959291675,
+          61.74233645493231
+        ]
+      },
+      "simulations": 300000,
+      "pace": 66.96348948119538,
+      "efficiency": [
+        114.51471806469144,
+        93.00982598263822
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14106.963050919452,
+      "current_games": {
+        "home": 6,
+        "away": 9
+      },
+      "interval80": [
+        [
+          63,
+          51
+        ],
+        [
+          90,
+          77
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "08dca86b532ce59265f823d0a233988a276cbc1b10bb80e626a07d08c0a0cd7f",
+    "sent_at": "2026-11-30T20:26:05.886Z",
+    "artifact_id": 15421315695,
+    "bets": []
+  },
+  {
+    "game": {
+      "id": "401921735",
+      "date": "2026-12-01T02:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "9",
+      "home_name": "Arizona State Sun Devils",
+      "home_aliases": [
+        "ASU",
+        "Arizona St",
+        "Arizona State",
+        "Arizona State Sun Devils"
+      ],
+      "away": "149",
+      "away_name": "Montana Grizzlies",
+      "away_aliases": [
+        "MONT",
+        "Montana",
+        "Montana Grizzlies"
+      ],
+      "market_id": "1399730",
+      "market_slug": "cbb-mont-arzst-2026-11-30",
+      "market_title": "Montana Grizzlies vs. Arizona State Sun Devils"
+    },
+    "prediction": {
+      "id": "401921735",
+      "mean": [
+        77.519,
+        69.128
+      ],
+      "score": [
+        78,
+        69
+      ],
+      "home_win": 0.7477666666666667,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          -0.9630359070401764,
+          -1.563653543388579
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "9",
+            "players": [
+              {
+                "id": "5174955",
+                "name": "Paulius Murauskas",
+                "minutes": 37.496270924258326,
+                "role_minutes": 33.936,
+                "baseline_minutes": 30.2880658436214,
+                "prior_only": false
+              },
+              {
+                "id": "5314722",
+                "name": "Joel Foxwell",
+                "minutes": 36.551940040145105,
+                "role_minutes": 33.08133333333333,
+                "baseline_minutes": 29.01822457378013,
+                "prior_only": false
+              },
+              {
+                "id": "5313031",
+                "name": "Dillan Shaw",
+                "minutes": 36.29633721893818,
+                "role_minutes": 32.85,
+                "baseline_minutes": 28.80658436213992,
+                "prior_only": false
+              },
+              {
+                "id": "5176787",
+                "name": "Emmanuel Innocenti",
+                "minutes": 17.49000976005009,
+                "role_minutes": 15.829333333333334,
+                "baseline_minutes": 8.653733098177543,
+                "prior_only": false
+              },
+              {
+                "id": "5178211",
+                "name": "Jonathan Griman",
+                "minutes": 16.140544721286116,
+                "role_minutes": 14.607999999999999,
+                "baseline_minutes": 6.20811287477954,
+                "prior_only": false
+              },
+              {
+                "id": "5329576",
+                "name": "JRob Croy",
+                "minutes": 14.260722243706612,
+                "role_minutes": 12.906666666666668,
+                "baseline_minutes": 16.93121693121693,
+                "prior_only": false
+              },
+              {
+                "id": "5242765",
+                "name": "Ben Defty",
+                "minutes": 14.034583724656098,
+                "role_minutes": 12.702000000000004,
+                "baseline_minutes": 13.897707231040565,
+                "prior_only": false
+              },
+              {
+                "id": "5176231",
+                "name": "Bryce Ford",
+                "minutes": 12.970922416809383,
+                "role_minutes": 11.739333333333335,
+                "baseline_minutes": 35.81422692533804,
+                "prior_only": false
+              },
+              {
+                "id": "5351291",
+                "name": "Filip Malesevic",
+                "minutes": 6.264847246008508,
+                "role_minutes": 5.670000000000001,
+                "baseline_minutes": 10.229276895943562,
+                "prior_only": false
+              },
+              {
+                "id": "5289378",
+                "name": "Marcus Vaughns",
+                "minutes": 5.52455665432849,
+                "role_minutes": null,
+                "baseline_minutes": 11.757789535567314,
+                "prior_only": true
+              },
+              {
+                "id": "5314834",
+                "name": "Nate Garcia",
+                "minutes": 1.37745612581257,
+                "role_minutes": 1.2466666666666666,
+                "baseline_minutes": 2.1164021164021163,
+                "prior_only": false
+              },
+              {
+                "id": "5351302",
+                "name": "Ajak Nyuon",
+                "minutes": 1.2492864114321491,
+                "role_minutes": 1.1306666666666667,
+                "baseline_minutes": 2.6337448559670777,
+                "prior_only": false
+              },
+              {
+                "id": "5455676",
+                "name": "Jokubas Rudaitis",
+                "minutes": 0.19888403955582568,
+                "role_minutes": 0.18000000000000005,
+                "baseline_minutes": 2.1164021164021163,
+                "prior_only": false
+              },
+              {
+                "id": "5311899",
+                "name": "Vijay Wallace",
+                "minutes": 0.14363847301254073,
+                "role_minutes": 0.13,
+                "baseline_minutes": 1.5285126396237507,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "149",
+            "players": [
+              {
+                "id": "5060727",
+                "name": "Tyler Thompson",
+                "minutes": 29.59353195259719,
+                "role_minutes": 26.720000000000002,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5460690",
+                "name": "Jordan Clark",
+                "minutes": 26.35212463543397,
+                "role_minutes": 23.793333333333333,
+                "baseline_minutes": 18.117326057298772,
+                "prior_only": false
+              },
+              {
+                "id": "5460689",
+                "name": "Jalen Brown",
+                "minutes": 20.888248975523314,
+                "role_minutes": 18.86,
+                "baseline_minutes": 13.751705320600273,
+                "prior_only": false
+              },
+              {
+                "id": "5314770",
+                "name": "Clayton Mpiana",
+                "minutes": 18.68793148004578,
+                "role_minutes": 16.87333333333333,
+                "baseline_minutes": 12.442019099590723,
+                "prior_only": false
+              },
+              {
+                "id": "5176819",
+                "name": "Garret Dutro",
+                "minutes": 16.867870196034996,
+                "role_minutes": 15.229999999999999,
+                "baseline_minutes": 9.058663028649386,
+                "prior_only": false
+              },
+              {
+                "id": "5177698",
+                "name": "Connor Dick",
+                "minutes": 16.627902683944328,
+                "role_minutes": 15.013333333333332,
+                "baseline_minutes": 18.3356070941337,
+                "prior_only": false
+              },
+              {
+                "id": "5106752",
+                "name": "Amari Jedkins",
+                "minutes": 16.325174437922254,
+                "role_minutes": 14.74,
+                "baseline_minutes": 12.442019099590723,
+                "prior_only": false
+              },
+              {
+                "id": "5241871",
+                "name": "LoLo Rudolph",
+                "minutes": 15.963377265847086,
+                "role_minutes": 14.413333333333332,
+                "baseline_minutes": 11.787175989085949,
+                "prior_only": false
+              },
+              {
+                "id": "5108041",
+                "name": "Josiah Sanders",
+                "minutes": 14.460811459371655,
+                "role_minutes": 13.056666666666665,
+                "baseline_minutes": 8.622100954979537,
+                "prior_only": false
+              },
+              {
+                "id": "5460693",
+                "name": "Semaj Carter",
+                "minutes": 12.854875032303319,
+                "role_minutes": 11.606666666666666,
+                "baseline_minutes": 10.259208731241474,
+                "prior_only": false
+              },
+              {
+                "id": "5313904",
+                "name": "Noah Bendinger",
+                "minutes": 4.020378779488316,
+                "role_minutes": 3.63,
+                "baseline_minutes": 4.693042291950887,
+                "prior_only": false
+              },
+              {
+                "id": "5315598",
+                "name": "Kenyon Aguino",
+                "minutes": 3.6438143758998778,
+                "role_minutes": 3.2899999999999996,
+                "baseline_minutes": 35.90723055934516,
+                "prior_only": false
+              },
+              {
+                "id": "4685648",
+                "name": "Courtney Anderson Jr.",
+                "minutes": 2.366448850001846,
+                "role_minutes": 2.1366666666666667,
+                "baseline_minutes": 2.946793997271487,
+                "prior_only": false
+              },
+              {
+                "id": "5460692",
+                "name": "Seven Pridgen",
+                "minutes": 0.7346697677852844,
+                "role_minutes": 0.6633333333333332,
+                "baseline_minutes": 1.4188267394270124,
+                "prior_only": false
+              },
+              {
+                "id": "5460691",
+                "name": "Jackson Haggins",
+                "minutes": 0.61284010780079,
+                "role_minutes": 0.5533333333333332,
+                "baseline_minutes": 0.21828103683492497,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          78.99714176740189,
+          68.76661683425799
+        ],
+        "adjusted_targets": [
+          78.0341058603617,
+          67.2029632908694
+        ]
+      },
+      "simulations": 300000,
+      "pace": 69.25101397280696,
+      "efficiency": [
+        114.0736246813974,
+        99.30051978915546
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14166.298370153718,
+      "current_games": {
+        "home": 7,
+        "away": 6
+      },
+      "interval80": [
+        [
+          64,
+          56
+        ],
+        [
+          91,
+          82
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "8bcc4520f0e9d939e8bc84099c0de0527f7cb5b4bee7e14016fecb8610a15acb",
+    "sent_at": "2026-11-30T20:26:05.886Z",
+    "artifact_id": 15421315695,
+    "bets": []
+  },
+  {
+    "game": {
+      "id": "401925881",
+      "date": "2026-12-01T01:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "233",
+      "home_name": "South Dakota Coyotes",
+      "home_aliases": [
+        "SDAK",
+        "South Dakota",
+        "South Dakota Coyotes"
+      ],
+      "away": "147",
+      "away_name": "Montana State Bobcats",
+      "away_aliases": [
+        "MTST",
+        "Montana St",
+        "Montana State",
+        "Montana State Bobcats"
+      ],
+      "market_id": "1399734",
+      "market_slug": "cbb-monst-sdak-2026-11-30",
+      "market_title": "Montana State Bobcats vs. South Dakota Coyotes"
+    },
+    "prediction": {
+      "id": "401925881",
+      "mean": [
+        76.13,
+        75.793
+      ],
+      "score": [
+        76,
+        77
+      ],
+      "home_win": 0.49694333333333335,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          0.06694694088423368,
+          -0.5195682863987718
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "233",
+            "players": [
+              {
+                "id": "5314751",
+                "name": "Vince Buzelis",
+                "minutes": 26.423259747455603,
+                "role_minutes": 27.13545566170525,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5175036",
+                "name": "Cade Kelderman",
+                "minutes": 25.854014172815027,
+                "role_minutes": 26.55086700008985,
+                "baseline_minutes": 21.22736740906906,
+                "prior_only": false
+              },
+              {
+                "id": "5093266",
+                "name": "Josiah Dotzler",
+                "minutes": 25.675541687323204,
+                "role_minutes": 26.36758407954239,
+                "baseline_minutes": 19.919884633872776,
+                "prior_only": false
+              },
+              {
+                "id": "5174643",
+                "name": "Stef van Bussel",
+                "minutes": 18.21119244116532,
+                "role_minutes": 18.70204546135186,
+                "baseline_minutes": 14.459221278641243,
+                "prior_only": false
+              },
+              {
+                "id": "5174659",
+                "name": "Kajus Kublickas",
+                "minutes": 17.315330553206383,
+                "role_minutes": 17.782037075858767,
+                "baseline_minutes": 18.15093734978369,
+                "prior_only": false
+              },
+              {
+                "id": "5241384",
+                "name": "Jahni Summers",
+                "minutes": 16.408970283747923,
+                "role_minutes": 16.851247342098173,
+                "baseline_minutes": 15.612882550873257,
+                "prior_only": false
+              },
+              {
+                "id": "5461750",
+                "name": "Iliam Fevry",
+                "minutes": 14.386282114840627,
+                "role_minutes": 14.774040909227036,
+                "baseline_minutes": 8.99855792340971,
+                "prior_only": false
+              },
+              {
+                "id": "5177043",
+                "name": "Jake Brack",
+                "minutes": 11.601878043801582,
+                "role_minutes": 11.914587763169719,
+                "baseline_minutes": 13.211557976819954,
+                "prior_only": false
+              },
+              {
+                "id": "5175359",
+                "name": "Josh Townley-Thomas",
+                "minutes": 11.205272520486426,
+                "role_minutes": 11.507292384175377,
+                "baseline_minutes": 10.306040698605992,
+                "prior_only": false
+              },
+              {
+                "id": "5176683",
+                "name": "Ethan Kizer",
+                "minutes": 11.011635706161966,
+                "role_minutes": 11.308436405019316,
+                "baseline_minutes": 21.193184852854777,
+                "prior_only": false
+              },
+              {
+                "id": "5461749",
+                "name": "Michael Nee",
+                "minutes": 7.23338485316847,
+                "role_minutes": 7.428348956305591,
+                "baseline_minutes": 3.7686268226245794,
+                "prior_only": false
+              },
+              {
+                "id": "5108002",
+                "name": "Elisha Warren",
+                "minutes": 5.249190749759412,
+                "role_minutes": null,
+                "baseline_minutes": 7.691075148213427,
+                "prior_only": true
+              },
+              {
+                "id": "5461751",
+                "name": "Brandon Domsch",
+                "minutes": 4.451313755795981,
+                "role_minutes": 4.571291665418825,
+                "baseline_minutes": 1.8458580355712226,
+                "prior_only": false
+              },
+              {
+                "id": "5461748",
+                "name": "Marvin Richard III",
+                "minutes": 3.3314863958473073,
+                "role_minutes": 3.4212811835524546,
+                "baseline_minutes": 1.8458580355712226,
+                "prior_only": false
+              },
+              {
+                "id": "5461752",
+                "name": "Tyler Netolicky",
+                "minutes": 1.4522761074334374,
+                "role_minutes": 1.4914198436704502,
+                "baseline_minutes": 0.3845537574106714,
+                "prior_only": false
+              },
+              {
+                "id": "5116128",
+                "name": "Melo Sanchez",
+                "minutes": 0.18897086699133886,
+                "role_minutes": 0.19406426881495017,
+                "baseline_minutes": 1.3843935266784169,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "147",
+            "players": [
+              {
+                "id": "5107844",
+                "name": "Jed Miller",
+                "minutes": 25.011297368251167,
+                "role_minutes": 25.88454065128916,
+                "baseline_minutes": 35.210921165908246,
+                "prior_only": false
+              },
+              {
+                "id": "5313224",
+                "name": "Cavin Holden",
+                "minutes": 21.665124486238728,
+                "role_minutes": 22.421539643567,
+                "baseline_minutes": 10.183249292829908,
+                "prior_only": false
+              },
+              {
+                "id": "5241290",
+                "name": "Jeremiah Davis",
+                "minutes": 20.970067353833574,
+                "role_minutes": 21.702215318490307,
+                "baseline_minutes": 26.872463411634484,
+                "prior_only": false
+              },
+              {
+                "id": "5313222",
+                "name": "Howie Keene",
+                "minutes": 20.636526005465775,
+                "role_minutes": 21.35702872286527,
+                "baseline_minutes": 20.53867912925839,
+                "prior_only": false
+              },
+              {
+                "id": "5061605",
+                "name": "Jaden Steppe",
+                "minutes": 18.968819263626777,
+                "role_minutes": 19.63109574474008,
+                "baseline_minutes": 21.338088795966055,
+                "prior_only": false
+              },
+              {
+                "id": "5241231",
+                "name": "Darnez Slater",
+                "minutes": 15.077144886057969,
+                "role_minutes": 15.603547627398905,
+                "baseline_minutes": 6.475218300332062,
+                "prior_only": false
+              },
+              {
+                "id": "5313225",
+                "name": "Christian King",
+                "minutes": 14.634933614512281,
+                "role_minutes": 15.14589701190894,
+                "baseline_minutes": 30.51285204771861,
+                "prior_only": false
+              },
+              {
+                "id": "5174671",
+                "name": "Waka Mbatch",
+                "minutes": 12.58849605130081,
+                "role_minutes": null,
+                "baseline_minutes": 14.389374000737917,
+                "prior_only": true
+              },
+              {
+                "id": "5314228",
+                "name": "London Praytor",
+                "minutes": 10.109530675044653,
+                "role_minutes": 10.462494362880193,
+                "baseline_minutes": 4.648874677161481,
+                "prior_only": false
+              },
+              {
+                "id": "5313226",
+                "name": "Seth Amunrud",
+                "minutes": 10.096619397043318,
+                "role_minutes": 10.449132301114062,
+                "baseline_minutes": 20.809248554913292,
+                "prior_only": false
+              },
+              {
+                "id": "5180916",
+                "name": "Isaiah Crane",
+                "minutes": 8.873275806416904,
+                "role_minutes": 9.183076948773195,
+                "baseline_minutes": 3.4866560078711104,
+                "prior_only": false
+              },
+              {
+                "id": "5456906",
+                "name": "Hale Hansen",
+                "minutes": 6.823610423705108,
+                "role_minutes": 7.0618496433999765,
+                "baseline_minutes": 2.103062353954003,
+                "prior_only": false
+              },
+              {
+                "id": "5313227",
+                "name": "James Steward",
+                "minutes": 5.893998407609047,
+                "role_minutes": 6.099781196238579,
+                "baseline_minutes": 1.2175624154470546,
+                "prior_only": false
+              },
+              {
+                "id": "5313223",
+                "name": "CJ Purdie",
+                "minutes": 4.315594671945945,
+                "role_minutes": 4.466269145329124,
+                "baseline_minutes": 1.0515311769770015,
+                "prior_only": false
+              },
+              {
+                "id": "5456907",
+                "name": "DJ Johnson",
+                "minutes": 4.315594671945945,
+                "role_minutes": 4.466269145329124,
+                "baseline_minutes": 1.0515311769770015,
+                "prior_only": false
+              },
+              {
+                "id": "5175379",
+                "name": "Calum Rutherfurd",
+                "minutes": 0.01936691700200125,
+                "role_minutes": 0.020043092649195772,
+                "baseline_minutes": 0.11068749231336858,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          76.65221840744529,
+          74.2501104160207
+        ],
+        "adjusted_targets": [
+          76.71916534832953,
+          73.73054212962194
+        ]
+      },
+      "simulations": 300000,
+      "pace": 69.417860990979,
+      "efficiency": [
+        110.42146403417186,
+        106.96110389467296
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14118.028356942354,
+      "current_games": {
+        "home": 10,
+        "away": 7
+      },
+      "interval80": [
+        [
+          63,
+          63
+        ],
+        [
+          90,
+          89
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "9a5e145e9cd6f6da8f07e02204e8d94d1a5205dc8d52b37d3f16922045eb5ea6",
+    "sent_at": "2026-11-30T20:26:05.886Z",
+    "artifact_id": 15421315695,
+    "bets": [
+      {
+        "kind": "spread",
+        "side": "home",
+        "line": 6.5,
+        "label": "South Dakota Coyotes +6.5",
+        "token": "38383637023612193653276702394687125459701400662077460923812396484678197154327",
+        "market_id": "7455237",
+        "slug": "cbb-monst-sdak-2026-11-30-spread-away-6pt5",
+        "fee_rate": 0.05,
+        "fee_exponent": 1,
+        "probability": 0.70644,
+        "price": 0.57,
+        "fee": 0.012255000000000002,
+        "ev_per_share": 0.124185,
+        "conservative_ev": 0.023616000000000047,
+        "depth_dollars": 830.8491,
+        "quoted_at": "2026-11-30T20:26:01.696661+00:00",
+        "book_timestamp": "1796070358738",
+        "game_id": "401925881",
+        "kickoff": "2026-12-01T01:00Z",
+        "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b"
+      }
+    ]
+  },
+  {
+    "game": {
+      "id": "401927383",
+      "date": "2026-12-01T01:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "93",
+      "home_name": "Murray State Racers",
+      "home_aliases": [
+        "MUR",
+        "Murray St",
+        "Murray State",
+        "Murray State Racers"
+      ],
+      "away": "265",
+      "away_name": "Washington State Cougars",
+      "away_aliases": [
+        "WSU",
+        "Washington St",
+        "Washington State",
+        "Washington State Cougars"
+      ],
+      "market_id": "1399737",
+      "market_slug": "cbb-washst-murst-2026-11-30",
+      "market_title": "Washington State Cougars vs. Murray State Racers"
+    },
+    "prediction": {
+      "id": "401927383",
+      "mean": [
+        85.895,
+        76.667
+      ],
+      "score": [
+        86,
+        77
+      ],
+      "home_win": 0.7691566666666667,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          -0.6186637486194196,
+          0.8775567171694663
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "93",
+            "players": [
+              {
+                "id": "5313873",
+                "name": "Roman Domon",
+                "minutes": 37.6111723631018,
+                "role_minutes": 34.11333333333334,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5313872",
+                "name": "Brayden Shorter",
+                "minutes": 24.70047776552738,
+                "role_minutes": 22.403333333333336,
+                "baseline_minutes": 36.964047936085215,
+                "prior_only": false
+              },
+              {
+                "id": "5176311",
+                "name": "Brigham Rogers",
+                "minutes": 23.719220874678427,
+                "role_minutes": 21.513333333333335,
+                "baseline_minutes": 18.96138482023968,
+                "prior_only": false
+              },
+              {
+                "id": "5460757",
+                "name": "Talis Soulhac",
+                "minutes": 23.39948548327821,
+                "role_minutes": 21.223333333333336,
+                "baseline_minutes": 15.872170439414113,
+                "prior_only": false
+              },
+              {
+                "id": "5313870",
+                "name": "Lachlan Crate",
+                "minutes": 18.76883498713708,
+                "role_minutes": 17.023333333333333,
+                "baseline_minutes": 13.741677762982688,
+                "prior_only": false
+              },
+              {
+                "id": "4685650",
+                "name": "Christian Jones",
+                "minutes": 14.957736126424109,
+                "role_minutes": 13.566666666666668,
+                "baseline_minutes": 13.84820239680426,
+                "prior_only": false
+              },
+              {
+                "id": "5460759",
+                "name": "Jonas Boulefaa",
+                "minutes": 12.03234105108416,
+                "role_minutes": 10.913333333333332,
+                "baseline_minutes": 8.308921438082555,
+                "prior_only": false
+              },
+              {
+                "id": "5460758",
+                "name": "Pavle Nikolic",
+                "minutes": 11.128261668504226,
+                "role_minutes": 10.093333333333334,
+                "baseline_minutes": 8.095872170439414,
+                "prior_only": false
+              },
+              {
+                "id": "5313868",
+                "name": "Mathis Courbon",
+                "minutes": 10.562293274531422,
+                "role_minutes": 9.58,
+                "baseline_minutes": 25.352862849533953,
+                "prior_only": false
+              },
+              {
+                "id": "5101808",
+                "name": "Kaden Magwood",
+                "minutes": 9.797868430723998,
+                "role_minutes": 8.886666666666667,
+                "baseline_minutes": 6.604527296937416,
+                "prior_only": false
+              },
+              {
+                "id": "5105578",
+                "name": "Ben Shtolzberg",
+                "minutes": 9.735391400220507,
+                "role_minutes": 8.83,
+                "baseline_minutes": 8.841544607190412,
+                "prior_only": false
+              },
+              {
+                "id": "5460756",
+                "name": "Mark Padjen",
+                "minutes": 3.3553840499816245,
+                "role_minutes": 3.043333333333334,
+                "baseline_minutes": 1.1717709720372835,
+                "prior_only": false
+              },
+              {
+                "id": "5180868",
+                "name": "Shon Tupuola",
+                "minutes": 0.18743109151047407,
+                "role_minutes": 0.17,
+                "baseline_minutes": 1.8109187749667108,
+                "prior_only": false
+              },
+              {
+                "id": "5313871",
+                "name": "Dillon Butler",
+                "minutes": 0.04410143329658215,
+                "role_minutes": 0.04000000000000001,
+                "baseline_minutes": 0.4260985352862849,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "265",
+            "players": [
+              {
+                "id": "5460883",
+                "name": "Lazerek Houston",
+                "minutes": 29.144270049451734,
+                "role_minutes": 27.16296778718501,
+                "baseline_minutes": 25.609756097560975,
+                "prior_only": false
+              },
+              {
+                "id": "5144104",
+                "name": "Jaylen Harrell",
+                "minutes": 25.43539023865835,
+                "role_minutes": 23.70622714292871,
+                "baseline_minutes": 22.83813747228381,
+                "prior_only": false
+              },
+              {
+                "id": "5241435",
+                "name": "Ronnie Harrison",
+                "minutes": 24.61836164265749,
+                "role_minutes": 22.944742247382393,
+                "baseline_minutes": 14.412416851441241,
+                "prior_only": false
+              },
+              {
+                "id": "4869779",
+                "name": "Jamari Phillips",
+                "minutes": 22.63670895147997,
+                "role_minutes": 21.09780739107927,
+                "baseline_minutes": 17.627494456762747,
+                "prior_only": false
+              },
+              {
+                "id": "5144141",
+                "name": "Tyler Kropp",
+                "minutes": 16.315487708736473,
+                "role_minutes": 15.20631898869462,
+                "baseline_minutes": 14.523281596452328,
+                "prior_only": false
+              },
+              {
+                "id": "5313055",
+                "name": "Dominik Robinson",
+                "minutes": 16.20798394610478,
+                "role_minutes": 15.106123607701685,
+                "baseline_minutes": 13.414634146341463,
+                "prior_only": false
+              },
+              {
+                "id": "5241913",
+                "name": "Sebastian Akins",
+                "minutes": 15.118612484770297,
+                "role_minutes": 14.090810413639929,
+                "baseline_minutes": 16.96230598669623,
+                "prior_only": false
+              },
+              {
+                "id": "5117582",
+                "name": "Ladji Dembele",
+                "minutes": 13.799899663154878,
+                "role_minutes": 12.861747073459915,
+                "baseline_minutes": 15.188470066518846,
+                "prior_only": false
+              },
+              {
+                "id": "5175042",
+                "name": "RJ Jones",
+                "minutes": 10.49236723285315,
+                "role_minutes": 9.779069184910576,
+                "baseline_minutes": 10.643015521064301,
+                "prior_only": false
+              },
+              {
+                "id": "4897857",
+                "name": "Casey Jones",
+                "minutes": 7.829857378341575,
+                "role_minutes": 7.297563582318855,
+                "baseline_minutes": 12.749445676274943,
+                "prior_only": false
+              },
+              {
+                "id": "5460886",
+                "name": "Mohamed Sankhe",
+                "minutes": 7.091664874937289,
+                "role_minutes": 6.609555299500693,
+                "baseline_minutes": 8.093126385809313,
+                "prior_only": false
+              },
+              {
+                "id": "5460884",
+                "name": "Pedro Sancho Moraga",
+                "minutes": 5.375188131584605,
+                "role_minutes": null,
+                "baseline_minutes": 11.086474501108647,
+                "prior_only": true
+              },
+              {
+                "id": "5460885",
+                "name": "Roman Stathis",
+                "minutes": 5.375188131584605,
+                "role_minutes": null,
+                "baseline_minutes": 11.086474501108647,
+                "prior_only": true
+              },
+              {
+                "id": "5241537",
+                "name": "Fraser Roxburgh",
+                "minutes": 0.36551279294775313,
+                "role_minutes": 0.34066429537598314,
+                "baseline_minutes": 3.76940133037694,
+                "prior_only": false
+              },
+              {
+                "id": "5101853",
+                "name": "Brayden Kyman",
+                "minutes": 0.13975489142119973,
+                "role_minutes": 0.13025399529081708,
+                "baseline_minutes": 1.441241685144124,
+                "prior_only": false
+              },
+              {
+                "id": "5313052",
+                "name": "Dio Blakely",
+                "minutes": 0.05375188131584605,
+                "role_minutes": 0.05009769049646811,
+                "baseline_minutes": 0.5543237250554324,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          87.00381293128255,
+          73.85990318047982
+        ],
+        "adjusted_targets": [
+          86.38514918266313,
+          74.73745989764929
+        ]
+      },
+      "simulations": 300000,
+      "pace": 73.2602356635616,
+      "efficiency": [
+        118.75994138325817,
+        100.81854434603802
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14159.405622854332,
+      "current_games": {
+        "home": 7,
+        "away": 8
+      },
+      "interval80": [
+        [
+          73,
+          64
+        ],
+        [
+          100,
+          90
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "63965e04ac73fa0f53f9f3b3cc133a7994b8ae696b91634ef55da7f9c06a8891",
+    "sent_at": "2026-11-30T20:26:07.131Z",
+    "artifact_id": 15421315695,
+    "bets": []
+  },
+  {
+    "game": {
+      "id": "401928625",
+      "date": "2026-12-01T01:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "2623",
+      "home_name": "Missouri State Bears",
+      "home_aliases": [
+        "MOST",
+        "Missouri St",
+        "Missouri State",
+        "Missouri State Bears"
+      ],
+      "away": "2815",
+      "away_name": "Lindenwood Lions",
+      "away_aliases": [
+        "LIN",
+        "Lindenwood",
+        "Lindenwood Lions"
+      ],
+      "market_id": "1399738",
+      "market_slug": "cbb-jac-msrst-2026-11-30",
+      "market_title": "Lindenwood Lions vs. Missouri State Bears"
+    },
+    "prediction": {
+      "id": "401928625",
+      "mean": [
+        73.954,
+        68.875
+      ],
+      "score": [
+        74,
+        69
+      ],
+      "home_win": 0.65307,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          -1.564539318293483,
+          -2.1627748626508723
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2623",
+            "players": [
+              {
+                "id": "5313693",
+                "name": "Trey Williams Jr.",
+                "minutes": 37.992551048505135,
+                "role_minutes": 35.35416877381073,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5313695",
+                "name": "Melakih Cunningham",
+                "minutes": 30.027679955943942,
+                "role_minutes": 27.942415967094835,
+                "baseline_minutes": 40,
+                "prior_only": false
+              },
+              {
+                "id": "5311837",
+                "name": "Andrej Acimovic",
+                "minutes": 25.51700650696346,
+                "role_minutes": 23.74498499713428,
+                "baseline_minutes": 19.397590361445783,
+                "prior_only": false
+              },
+              {
+                "id": "5460063",
+                "name": "Dylan Rowe",
+                "minutes": 24.687332434821673,
+                "role_minutes": 22.97292741310138,
+                "baseline_minutes": 16.626506024096383,
+                "prior_only": false
+              },
+              {
+                "id": "5460061",
+                "name": "Kevin Stubblefield Jr.",
+                "minutes": 21.951944118371667,
+                "role_minutes": 20.427497387141365,
+                "baseline_minutes": 8.795180722891565,
+                "prior_only": false
+              },
+              {
+                "id": "5460067",
+                "name": "Jordan Blair",
+                "minutes": 19.15858730779821,
+                "role_minutes": 17.828124473213983,
+                "baseline_minutes": 16.385542168674696,
+                "prior_only": false
+              },
+              {
+                "id": "5189273",
+                "name": "Christian Thompson",
+                "minutes": 11.10096662463951,
+                "role_minutes": 10.330063045750313,
+                "baseline_minutes": 10.602409638554215,
+                "prior_only": false
+              },
+              {
+                "id": "5313697",
+                "name": "Cameron Boone",
+                "minutes": 9.633639117139834,
+                "role_minutes": 8.964633694076397,
+                "baseline_minutes": 13.6144578313253,
+                "prior_only": false
+              },
+              {
+                "id": "5460064",
+                "name": "Ngundeng Ruey",
+                "minutes": 9.220613596510297,
+                "role_minutes": 8.580290617308926,
+                "baseline_minutes": 9.036144578313252,
+                "prior_only": false
+              },
+              {
+                "id": "5254163",
+                "name": "Isaiah Medina",
+                "minutes": 5.434546324072866,
+                "role_minutes": null,
+                "baseline_minutes": 12.048192771084336,
+                "prior_only": true
+              },
+              {
+                "id": "5176083",
+                "name": "Matt Gray",
+                "minutes": 2.9926235091227915,
+                "role_minutes": 2.784801591315195,
+                "baseline_minutes": 7.469879518072289,
+                "prior_only": false
+              },
+              {
+                "id": "5460062",
+                "name": "Amare Oba",
+                "minutes": 1.8042693795921916,
+                "role_minutes": 1.6789723879842215,
+                "baseline_minutes": 0.7228915662650601,
+                "prior_only": false
+              },
+              {
+                "id": "5460065",
+                "name": "Leano Rolle",
+                "minutes": 0.23912003825920614,
+                "role_minutes": 0.22251441286537882,
+                "baseline_minutes": 2.650602409638554,
+                "prior_only": false
+              },
+              {
+                "id": "5460066",
+                "name": "Dimitar Zetov",
+                "minutes": 0.15216729707404023,
+                "role_minutes": 0.14160008091433193,
+                "baseline_minutes": 1.686746987951807,
+                "prior_only": false
+              },
+              {
+                "id": "5460060",
+                "name": "Kuol Kuol",
+                "minutes": 0.08695274118516588,
+                "role_minutes": 0.08091433195104684,
+                "baseline_minutes": 0.9638554216867469,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "2815",
+            "players": [
+              {
+                "id": "5461486",
+                "name": "Shamiere Green",
+                "minutes": 29.23949894989499,
+                "role_minutes": 25.7707036665908,
+                "baseline_minutes": 24.96782178217822,
+                "prior_only": false
+              },
+              {
+                "id": "5313152",
+                "name": "Xavier Spencer",
+                "minutes": 27.32249474947495,
+                "role_minutes": 24.08112111726972,
+                "baseline_minutes": 27.21410891089109,
+                "prior_only": false
+              },
+              {
+                "id": "5142617",
+                "name": "Makhan Diouf",
+                "minutes": 23.766914191419144,
+                "role_minutes": 20.947352885421246,
+                "baseline_minutes": 18.10272277227723,
+                "prior_only": false
+              },
+              {
+                "id": "5461487",
+                "name": "Marsai Mason",
+                "minutes": 23.373087308730874,
+                "role_minutes": 20.600247214866208,
+                "baseline_minutes": 17.103960396039604,
+                "prior_only": false
+              },
+              {
+                "id": "5314781",
+                "name": "Dom Clay",
+                "minutes": 20.52482748274828,
+                "role_minutes": 18.089887510459693,
+                "baseline_minutes": 19.106435643564357,
+                "prior_only": false
+              },
+              {
+                "id": "4432398",
+                "name": "Noah Taitz",
+                "minutes": 17.135013501350134,
+                "role_minutes": 15.102220322688284,
+                "baseline_minutes": 18.48514851485148,
+                "prior_only": false
+              },
+              {
+                "id": "5144094",
+                "name": "Kellen Robinson",
+                "minutes": 14.44505700570057,
+                "role_minutes": 12.731383809921878,
+                "baseline_minutes": 12.228960396039604,
+                "prior_only": false
+              },
+              {
+                "id": "5461490",
+                "name": "Derek Rollins",
+                "minutes": 13.168654365436543,
+                "role_minutes": 11.606405770528475,
+                "baseline_minutes": 14.85519801980198,
+                "prior_only": false
+              },
+              {
+                "id": "5461489",
+                "name": "Parker Seithel",
+                "minutes": 11.438156315631565,
+                "role_minutes": 10.08120342306152,
+                "baseline_minutes": 12.486386138613861,
+                "prior_only": false
+              },
+              {
+                "id": "5241437",
+                "name": "Malek Archie",
+                "minutes": 10.384113411341135,
+                "role_minutes": 9.15220572084751,
+                "baseline_minutes": 14.225247524752476,
+                "prior_only": false
+              },
+              {
+                "id": "5174799",
+                "name": "Matar Diop",
+                "minutes": 7.2061956195619565,
+                "role_minutes": 6.3512966550298176,
+                "baseline_minutes": 12.60148514851485,
+                "prior_only": false
+              },
+              {
+                "id": "5239794",
+                "name": "Miles White",
+                "minutes": 0.9431818181818182,
+                "role_minutes": 0.8312884971706144,
+                "baseline_minutes": 0.375,
+                "prior_only": false
+              },
+              {
+                "id": "5461488",
+                "name": "Marko Lukanoski",
+                "minutes": 0.7462121212121212,
+                "role_minutes": 0.6576860800908074,
+                "baseline_minutes": 4.875,
+                "prior_only": false
+              },
+              {
+                "id": "5461484",
+                "name": "RJ Chastang",
+                "minutes": 0.15897839783978399,
+                "role_minutes": 0.14011817326757464,
+                "baseline_minutes": 1.7487623762376239,
+                "prior_only": false
+              },
+              {
+                "id": "5461485",
+                "name": "Miles Elliott",
+                "minutes": 0.14761476147614763,
+                "role_minutes": 0.1301026492052781,
+                "baseline_minutes": 1.6237623762376239,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": true
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          76.04222631164167,
+          69.055524209668
+        ],
+        "adjusted_targets": [
+          74.47768699334819,
+          66.89274934701712
+        ]
+      },
+      "simulations": 300000,
+      "pace": 70.13195167876144,
+      "efficiency": [
+        108.42736369287451,
+        98.46513972115875
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 14171.168477358917,
+      "current_games": {
+        "home": 6,
+        "away": 8
+      },
+      "interval80": [
+        [
+          61,
+          56
+        ],
+        [
+          88,
+          82
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "dd846d4fec77d76b6e8d39b25daf4c32de53cc65e4b76e298955a4b7ffc5d80f",
+    "sent_at": "2026-11-30T20:26:07.131Z",
+    "artifact_id": 15421315695,
+    "bets": []
+  },
+  {
+    "game": {
+      "id": "401926789",
+      "date": "2026-12-01T00:00Z",
+      "season": 2027,
+      "neutral": false,
+      "complete": false,
+      "period": 0,
+      "conference_game": false,
+      "home": "338",
+      "home_name": "Kennesaw State Owls",
+      "home_aliases": [
+        "KENN",
+        "Kennesaw St",
+        "Kennesaw State",
+        "Kennesaw State Owls"
+      ],
+      "away": "50",
+      "away_name": "Florida A&M Rattlers",
+      "away_aliases": [
+        "FAMU",
+        "Florida A&M",
+        "Florida A&M Rattlers"
+      ],
+      "market_id": "1432542",
+      "market_slug": "cbb-flam-kenest-2026-11-30",
+      "market_title": "Florida A&M Rattlers vs. Kennesaw State Owls"
+    },
+    "prediction": {
+      "id": "401926789",
+      "mean": [
+        89.272,
+        65.193
+      ],
+      "score": [
+        89,
+        65
+      ],
+      "home_win": 0.97528,
+      "rotation": {
+        "policy": "recent-role-ridge-v1",
+        "context_hash": "80e5a39934f57f1af12e5a545d9ee3c727e4da6811e5f5b72e22178b27aad59a",
+        "trained_through": "2025-06-30",
+        "score_delta": [
+          0.33009598339135693,
+          0.0849294757661962
+        ],
+        "teams": {
+          "home": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "338",
+            "players": [
+              {
+                "id": "5460603",
+                "name": "Levi Ball",
+                "minutes": 22.831141891665826,
+                "role_minutes": 22.831141891665826,
+                "baseline_minutes": 8.558329088130412,
+                "prior_only": false
+              },
+              {
+                "id": "5312348",
+                "name": "Amir Taylor",
+                "minutes": 22.051590886279236,
+                "role_minutes": 22.051590886279236,
+                "baseline_minutes": 22.26184411614875,
+                "prior_only": false
+              },
+              {
+                "id": "5460605",
+                "name": "Kyler Theophile",
+                "minutes": 20.50252601291445,
+                "role_minutes": 20.50252601291445,
+                "baseline_minutes": 8.965868568517577,
+                "prior_only": false
+              },
+              {
+                "id": "5312350",
+                "name": "Trey Simpson",
+                "minutes": 18.44491284419017,
+                "role_minutes": 18.44491284419017,
+                "baseline_minutes": 22.975038206826284,
+                "prior_only": false
+              },
+              {
+                "id": "5312345",
+                "name": "Kaden Rickard",
+                "minutes": 15.821874268125395,
+                "role_minutes": 15.821874268125395,
+                "baseline_minutes": 16.454406520631682,
+                "prior_only": false
+              },
+              {
+                "id": "5312340",
+                "name": "Jacoby Hill",
+                "minutes": 15.50403158352571,
+                "role_minutes": 15.50403158352571,
+                "baseline_minutes": 8.04890473764646,
+                "prior_only": false
+              },
+              {
+                "id": "5313669",
+                "name": "Avery Thomas II",
+                "minutes": 13.53006122653819,
+                "role_minutes": 13.53006122653819,
+                "baseline_minutes": 7.539480387162506,
+                "prior_only": false
+              },
+              {
+                "id": "5460602",
+                "name": "Antwane Daniels",
+                "minutes": 13.43972698986249,
+                "role_minutes": 13.43972698986249,
+                "baseline_minutes": 7.080998471726948,
+                "prior_only": false
+              },
+              {
+                "id": "4848623",
+                "name": "Kris Parker",
+                "minutes": 13.128575730201748,
+                "role_minutes": 13.128575730201746,
+                "baseline_minutes": 5.5017829852266935,
+                "prior_only": false
+              },
+              {
+                "id": "5176773",
+                "name": "CJ Beaumont",
+                "minutes": 12.640101709659072,
+                "role_minutes": 12.640101709659072,
+                "baseline_minutes": 4.381049414161997,
+                "prior_only": false
+              },
+              {
+                "id": "5460604",
+                "name": "Zyree Brown",
+                "minutes": 12.235270500853158,
+                "role_minutes": 12.235270500853158,
+                "baseline_minutes": 5.043301069791136,
+                "prior_only": false
+              },
+              {
+                "id": "5176186",
+                "name": "RJ Johnson",
+                "minutes": 4.165412024490616,
+                "role_minutes": 4.165412024490616,
+                "baseline_minutes": 21.141110545084054,
+                "prior_only": false
+              },
+              {
+                "id": "5242126",
+                "name": "Braedan Lue",
+                "minutes": 3.5431095051691255,
+                "role_minutes": 3.5431095051691255,
+                "baseline_minutes": 17.98267957208354,
+                "prior_only": false
+              },
+              {
+                "id": "5176187",
+                "name": "Frankquon Sherman",
+                "minutes": 3.3925524440429586,
+                "role_minutes": 3.3925524440429586,
+                "baseline_minutes": 17.218543046357613,
+                "prior_only": false
+              },
+              {
+                "id": "5176770",
+                "name": "Jaden Harris",
+                "minutes": 3.141624008832681,
+                "role_minutes": 3.141624008832681,
+                "baseline_minutes": 15.944982170147732,
+                "prior_only": false
+              },
+              {
+                "id": "5222134",
+                "name": "Keriawn Berry",
+                "minutes": 1.619324835223661,
+                "role_minutes": 1.6193248352236609,
+                "baseline_minutes": 1.4263881813550687,
+                "prior_only": false
+              },
+              {
+                "id": "5460606",
+                "name": "Tobiaz Tolbert",
+                "minutes": 1.6092876978152497,
+                "role_minutes": 1.6092876978152497,
+                "baseline_minutes": 1.3754457463066734,
+                "prior_only": false
+              },
+              {
+                "id": "5107296",
+                "name": "Perry Smith Jr.",
+                "minutes": 0.9635651912074675,
+                "role_minutes": 0.9635651912074675,
+                "baseline_minutes": 4.89047376464595,
+                "prior_only": false
+              },
+              {
+                "id": "5312349",
+                "name": "Brendan Tousignaut",
+                "minutes": 0.555388269932082,
+                "role_minutes": 0.555388269932082,
+                "baseline_minutes": 0.10188487009679062,
+                "prior_only": false
+              },
+              {
+                "id": "5180677",
+                "name": "Anthony Enoh",
+                "minutes": 0.49181973301214493,
+                "role_minutes": 0.49181973301214493,
+                "baseline_minutes": 2.4961793173713707,
+                "prior_only": false
+              },
+              {
+                "id": "5242128",
+                "name": "Dozie Onyirimba",
+                "minutes": 0.3881026464585633,
+                "role_minutes": 0.3881026464585633,
+                "baseline_minutes": 0.6113092205807438,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": false
+          },
+          "away": {
+            "status": "expected",
+            "budget": 200,
+            "team_id": "50",
+            "players": [
+              {
+                "id": "5313144",
+                "name": "Jaden Kempson",
+                "minutes": 25.44483088865366,
+                "role_minutes": 25.44483088865366,
+                "baseline_minutes": 10.627767647824953,
+                "prior_only": false
+              },
+              {
+                "id": "5462545",
+                "name": "Ben Ndour",
+                "minutes": 24.581212090663172,
+                "role_minutes": 24.581212090663172,
+                "baseline_minutes": 7.554050533993228,
+                "prior_only": false
+              },
+              {
+                "id": "5240880",
+                "name": "Daisean Williford",
+                "minutes": 20.52522808609305,
+                "role_minutes": 20.52522808609305,
+                "baseline_minutes": 10.210992445949469,
+                "prior_only": false
+              },
+              {
+                "id": "5280926",
+                "name": "Jayden Joseph",
+                "minutes": 13.727170388292423,
+                "role_minutes": 13.72717038829242,
+                "baseline_minutes": 7.033081531648867,
+                "prior_only": false
+              },
+              {
+                "id": "5325879",
+                "name": "Antonio Baker Jr.",
+                "minutes": 13.727170388292423,
+                "role_minutes": 13.72717038829242,
+                "baseline_minutes": 23.704089606668404,
+                "prior_only": false
+              },
+              {
+                "id": "5243388",
+                "name": "Ralph Martino Jr.",
+                "minutes": 12.76946082631853,
+                "role_minutes": 12.76946082631853,
+                "baseline_minutes": 6.251628028132327,
+                "prior_only": false
+              },
+              {
+                "id": "5240537",
+                "name": "Assane Mbaye",
+                "minutes": 12.635045449199389,
+                "role_minutes": 12.635045449199389,
+                "baseline_minutes": 4.167752018754884,
+                "prior_only": false
+              },
+              {
+                "id": "5462540",
+                "name": "Chandler Davis",
+                "minutes": 12.500630072080247,
+                "role_minutes": 12.500630072080247,
+                "baseline_minutes": 6.251628028132327,
+                "prior_only": false
+              },
+              {
+                "id": "5321953",
+                "name": "Ashton Williams",
+                "minutes": 11.398423979703278,
+                "role_minutes": 11.398423979703278,
+                "baseline_minutes": 3.3342016150039075,
+                "prior_only": false
+              },
+              {
+                "id": "5462543",
+                "name": "Mihailo Stijovic",
+                "minutes": 9.617420232874641,
+                "role_minutes": 9.617420232874641,
+                "baseline_minutes": 3.855170617348268,
+                "prior_only": false
+              },
+              {
+                "id": "5241426",
+                "name": "Tuscan Onuoha",
+                "minutes": 9.530050237747197,
+                "role_minutes": 9.530050237747197,
+                "baseline_minutes": 4.792914821568116,
+                "prior_only": false
+              },
+              {
+                "id": "5462544",
+                "name": "Alex Montes",
+                "minutes": 8.367357225666616,
+                "role_minutes": 8.367357225666616,
+                "baseline_minutes": 1.5629070070330817,
+                "prior_only": false
+              },
+              {
+                "id": "5177530",
+                "name": "Micah Octave",
+                "minutes": 4.4357074449317,
+                "role_minutes": 4.4357074449317,
+                "baseline_minutes": 22.922636103151863,
+                "prior_only": false
+              },
+              {
+                "id": "5221329",
+                "name": "Joel Mokweza",
+                "minutes": 4.338256296520322,
+                "role_minutes": 4.338256296520322,
+                "baseline_minutes": 2.969523313362855,
+                "prior_only": false
+              },
+              {
+                "id": "5105593",
+                "name": "Jaquan Sanders",
+                "minutes": 4.113110539845758,
+                "role_minutes": 4.113110539845758,
+                "baseline_minutes": 21.255535295649906,
+                "prior_only": false
+              },
+              {
+                "id": "4897175",
+                "name": "Tyler Shirley",
+                "minutes": 3.9114874741670445,
+                "role_minutes": 3.9114874741670445,
+                "baseline_minutes": 20.213597290961186,
+                "prior_only": false
+              },
+              {
+                "id": "5107408",
+                "name": "Jordan Chatman",
+                "minutes": 3.47799788295781,
+                "role_minutes": 3.47799788295781,
+                "baseline_minutes": 17.97343058088044,
+                "prior_only": false
+              },
+              {
+                "id": "4684293",
+                "name": "Kaleb Washington",
+                "minutes": 2.621099853823277,
+                "role_minutes": 2.621099853823277,
+                "baseline_minutes": 13.545194060953374,
+                "prior_only": false
+              },
+              {
+                "id": "5313446",
+                "name": "Miles Ndalama",
+                "minutes": 2.2783406421694643,
+                "role_minutes": 2.2783406421694643,
+                "baseline_minutes": 11.773899452982548,
+                "prior_only": false
+              }
+            ],
+            "availability_applied": false,
+            "current_roster_applied": false
+          }
+        },
+        "note": "Expected regulation minutes; role correction is separate from unconfirmed health. Existing availability betting blocks remain.",
+        "base_targets": [
+          89.1707821398779,
+          63.398635162622895
+        ],
+        "adjusted_targets": [
+          89.50087812326926,
+          63.48356463838909
+        ]
+      },
+      "simulations": 300000,
+      "pace": 74.31095622195733,
+      "efficiency": [
+        119.99681698824622,
+        85.31532681837558
+      ],
+      "phase": "established",
+      "error_model": "matchup-margin-v1",
+      "effective_residuals": 13638.735983838867,
+      "current_games": {
+        "home": 8,
+        "away": 7
+      },
+      "interval80": [
+        [
+          76,
+          52
+        ],
+        [
+          103,
+          79
+        ]
+      ],
+      "rotation_status": "adjusted"
+    },
+    "forecast_hash": "f7d07910d5ab76a8b2d05e3771cee4aacb6b0f8f6097825b2b185b2a218abe4b",
+    "frozen_at": "2026-11-30T20:25:44.967869+00:00",
+    "version": "cbb-1.2.0",
+    "publication_key": "f361a33f7a505fbd2568d92392e8c91715514127b41aa15ff986879e933af45d",
+    "sent_at": "2026-11-30T20:26:07.131Z",
+    "artifact_id": 15421315695,
+    "bets": []
   }
 ]
