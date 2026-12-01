@@ -1319,6 +1319,14 @@
   ],
   "source": "data/weeks/2026_w12.json"
  },
+ "2026_12_CAR_TB": {
+  "label": "A",
+  "scores": [
+   20,
+   38
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
  "2026_12_CHI_DET": {
   "label": "A",
   "scores": [
@@ -1348,6 +1356,22 @@
   "scores": [
    13,
    10
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
+ "2026_12_LV_CLE": {
+  "label": "A",
+  "scores": [
+   13,
+   16
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
+ "2026_12_NE_LAC": {
+  "label": "A",
+  "scores": [
+   10,
+   35
   ],
   "source": "data/weeks/2026_w12.json"
  },
@@ -1383,11 +1407,27 @@
   ],
   "source": "data/weeks/2026_w12.json"
  },
+ "2026_12_SEA_SF": {
+  "label": "H",
+  "scores": [
+   20,
+   17
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
  "2026_12_TEN_JAX": {
   "label": "H",
   "scores": [
    37,
    20
+  ],
+  "source": "data/weeks/2026_w12.json"
+ },
+ "2026_12_WAS_ARI": {
+  "label": "A",
+  "scores": [
+   17,
+   27
   ],
   "source": "data/weeks/2026_w12.json"
  }
