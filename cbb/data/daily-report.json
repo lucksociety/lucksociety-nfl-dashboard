@@ -4036,7 +4036,7 @@
       "total_mae": 13.026053475935829
     }
   },
-  "generated_at": "2026-12-01T16:16:53.500040+00:00",
+  "generated_at": "2026-12-01T16:29:34.995060+00:00",
   "version": "cbb-1.2.1",
   "training_results": 26688,
   "chronological_holdouts_scope": "Rating and calibrated error baseline without the role correction",
