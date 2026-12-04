@@ -1430,5 +1430,13 @@
    27
   ],
   "source": "data/weeks/2026_w12.json"
+ },
+ "2026_13_KC_LA": {
+  "label": "A",
+  "scores": [
+   10,
+   17
+  ],
+  "source": "data/weeks/2026_w13.json"
  }
 }
