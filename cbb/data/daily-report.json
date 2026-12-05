@@ -4036,9 +4036,9 @@
       "total_mae": 13.026053475935829
     }
   },
-  "generated_at": "2026-12-04T19:52:37.229875+00:00",
+  "generated_at": "2026-12-05T19:28:39.920765+00:00",
   "version": "cbb-1.2.1",
-  "training_results": 26853,
+  "training_results": 26874,
   "chronological_holdouts_scope": "Rating and calibrated error baseline without the role correction",
   "chronological_holdouts": {
     "2026": {
@@ -4051,13 +4051,13 @@
       "margin_interval80_coverage": 0.8116925064599483
     },
     "2027": {
-      "games": 1735,
-      "winner_brier": 0.15676711383285294,
-      "winner_log_loss": 0.47216963385686755,
-      "winner_accuracy": 0.7631123919308357,
-      "margin_mae": 14.167879394812651,
-      "total_mae": 14.267675936599437,
-      "margin_interval80_coverage": 0.7942363112391931
+      "games": 1754,
+      "winner_brier": 0.1570373428591788,
+      "winner_log_loss": 0.4728796290259224,
+      "winner_accuracy": 0.7633979475484607,
+      "margin_mae": 14.128536773090062,
+      "total_mae": 14.277221493728623,
+      "margin_interval80_coverage": 0.7936145952109465
     }
   }
 }
