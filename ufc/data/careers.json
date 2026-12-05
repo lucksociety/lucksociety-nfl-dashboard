@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshed_at": "2026-12-04T21:12:17.836240+00:00",
+  "refreshed_at": "2026-12-05T20:54:46.902294+00:00",
   "bouts": [
     {
       "id": "espn:211998",
@@ -7468,6 +7468,120 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600061665/competitions/401935762?lang=en&region=us"
+    },
+    {
+      "id": "espn:401933601",
+      "date": "2026-12-05T14:50:00+00:00",
+      "event": "UFC Fight Night: Adesanya vs Kopylov",
+      "promotion": "ufc",
+      "weight": "Flyweight",
+      "athlete_ids": [
+        "3895544",
+        "3896934"
+      ],
+      "names": [
+        "Bruno Silva",
+        "Jafel Filho"
+      ],
+      "winner_id": "3896934",
+      "outcome": "DECISIVE",
+      "method": "Submission",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600062700/competitions/401933601?lang=en&region=us"
+    },
+    {
+      "id": "espn:401933602",
+      "date": "2026-12-05T14:50:00+00:00",
+      "event": "UFC Fight Night: Adesanya vs Kopylov",
+      "promotion": "ufc",
+      "weight": "Light Heavyweight",
+      "athlete_ids": [
+        "5206516",
+        "5292007"
+      ],
+      "names": [
+        "Uran Satybaldiev",
+        "Ivan Gnizditskiy"
+      ],
+      "winner_id": "5206516",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600062700/competitions/401933602?lang=en&region=us"
+    },
+    {
+      "id": "espn:401933604",
+      "date": "2026-12-05T14:50:00+00:00",
+      "event": "UFC Fight Night: Adesanya vs Kopylov",
+      "promotion": "ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "5345640",
+        "5445620"
+      ],
+      "names": [
+        "Mehemmedeli Osmanli",
+        "Pavel Andrusca"
+      ],
+      "winner_id": "5445620",
+      "outcome": "DECISIVE",
+      "method": "Decision - Split",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600062700/competitions/401933604?lang=en&region=us"
+    },
+    {
+      "id": "espn:401933605",
+      "date": "2026-12-05T14:50:00+00:00",
+      "event": "UFC Fight Night: Adesanya vs Kopylov",
+      "promotion": "ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5013686",
+        "5364355"
+      ],
+      "names": [
+        "Matthieu Letho Duclos",
+        "Modestino Rodrigues"
+      ],
+      "winner_id": "5013686",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600062700/competitions/401933605?lang=en&region=us"
+    },
+    {
+      "id": "espn:401933606",
+      "date": "2026-12-05T14:50:00+00:00",
+      "event": "UFC Fight Night: Adesanya vs Kopylov",
+      "promotion": "ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4905308",
+        "5236383"
+      ],
+      "names": [
+        "Abdul Hussein",
+        "Hecher Sosa"
+      ],
+      "winner_id": "4905308",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600062700/competitions/401933606?lang=en&region=us"
+    },
+    {
+      "id": "espn:401937586",
+      "date": "2026-12-05T14:50:00+00:00",
+      "event": "UFC Fight Night: Adesanya vs Kopylov",
+      "promotion": "ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "4341572",
+        "5212599"
+      ],
+      "names": [
+        "Robert Bryczek",
+        "Anvarbek Daniyalbekov"
+      ],
+      "winner_id": "5212599",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600062700/competitions/401937586?lang=en&region=us"
     }
   ]
 }
