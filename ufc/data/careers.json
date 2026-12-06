@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshed_at": "2026-12-05T20:54:46.902294+00:00",
+  "refreshed_at": "2026-12-06T20:56:11.964736+00:00",
   "bouts": [
     {
       "id": "espn:211998",
@@ -877,6 +877,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/bellator/events/401029339/competitions/249493?lang=en&region=us"
     },
     {
+      "id": "espn:401911733",
+      "date": "2018-07-15T04:00:00+00:00",
+      "event": "PEF 1: Soto vs. Rojas",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399288"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "Angel Soto"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "TKO (Punches)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600061281/competitions/401911733?lang=en&region=us"
+    },
+    {
       "id": "espn:401331888",
       "date": "2018-07-20T04:00:00+00:00",
       "event": "Georgia MMA - Georgia MMA",
@@ -932,6 +951,25 @@
       "outcome": "DECISIVE",
       "method": "TKO (Doctor Stoppage)",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056215/competitions/401830780?lang=en&region=us"
+    },
+    {
+      "id": "espn:401911732",
+      "date": "2018-09-19T04:00:00+00:00",
+      "event": "FFC 34: Mora vs. Diaz",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399287"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "Andres Santillana"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "Decision - Majority",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600061280/competitions/401911732?lang=en&region=us"
     },
     {
       "id": "espn:401879435",
@@ -1200,6 +1238,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/shooto-japan/events/401221888/competitions/401408941?lang=en&region=us"
     },
     {
+      "id": "espn:401828573",
+      "date": "2019-05-25T04:00:00+00:00",
+      "event": "Qualify Combat 8",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5310567",
+        "5310951"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Leonardo da Silva Santos"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056150/competitions/401828573?lang=en&region=us"
+    },
+    {
       "id": "espn:401408940",
       "date": "2019-06-08T04:00:00+00:00",
       "event": "Spartano's Fight MMA 2",
@@ -1352,6 +1409,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/bellator/events/401139826/competitions/270186?lang=en&region=us"
     },
     {
+      "id": "espn:401911731",
+      "date": "2019-09-06T04:00:00+00:00",
+      "event": "TWC 10: Rojas vs. Vargas",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399286"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "Nick Vargas"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "TKO (Punches)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600061279/competitions/401911731?lang=en&region=us"
+    },
+    {
       "id": "espn:401673800",
       "date": "2019-09-07T16:00:00+00:00",
       "event": "GMC 21: German MMA Championship 21",
@@ -1483,6 +1559,25 @@
       "outcome": "DECISIVE",
       "method": "Submission (Guillotine)",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600059739/competitions/401873683?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828574",
+      "date": "2019-11-08T05:00:00+00:00",
+      "event": "Thunder Fight 20",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5310567",
+        "5310952"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Vander Ferreira"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "Submission (Rear Naked Choke)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600021861/competitions/401828574?lang=en&region=us"
     },
     {
       "id": "espn:401461570",
@@ -1789,6 +1884,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/cage-warriors/events/401221184/competitions/401461571?lang=en&region=us"
     },
     {
+      "id": "espn:401682321",
+      "date": "2020-10-10T16:00:00+00:00",
+      "event": "Eternal MMA 53",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "3871738",
+        "5001014"
+      ],
+      "names": [
+        "Shantaram Maharaj",
+        "Cody Haddon"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "TKO (Punches)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600006181/competitions/401682321?lang=en&region=us"
+    },
+    {
       "id": "espn:401249074",
       "date": "2020-10-10T21:00:00+00:00",
       "event": "UFC Fight Night: Moraes vs. Sandhagen",
@@ -1808,6 +1922,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/401223164/competitions/401249074?lang=en&region=us"
     },
     {
+      "id": "espn:401828695",
+      "date": "2020-10-11T16:00:00+00:00",
+      "event": "Thunder Fight 23",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5143889",
+        "5310567"
+      ],
+      "names": [
+        "Hugo Paiva",
+        "Roque Concei\u00e7\u00e3o"
+      ],
+      "winner_id": "5143889",
+      "outcome": "DECISIVE",
+      "method": "Decision - Split",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600008670/competitions/401828695?lang=en&region=us"
+    },
+    {
       "id": "espn:401655910",
       "date": "2020-10-24T04:00:00+00:00",
       "event": "FFC: Selection 4",
@@ -1825,6 +1958,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600044981/competitions/401655910?lang=en&region=us"
+    },
+    {
+      "id": "espn:401411233",
+      "date": "2020-10-31T01:00:00+00:00",
+      "event": "LFA 94: Demopoulos vs. Godinez",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4916605",
+        "4917037"
+      ],
+      "names": [
+        "Edwin Cooper Jr.",
+        "Ethyn Ewing"
+      ],
+      "winner_id": "4916605",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/401223906/competitions/401411233?lang=en&region=us"
     },
     {
       "id": "espn:401408926",
@@ -1920,6 +2072,25 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600005828/competitions/401565022?lang=en&region=us"
+    },
+    {
+      "id": "espn:401682320",
+      "date": "2021-02-14T04:00:00+00:00",
+      "event": "Eternal MMA 56",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5001014",
+        "5001015"
+      ],
+      "names": [
+        "Cody Haddon",
+        "Mark Familari"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "TKO (Punches)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600037419/competitions/401682320?lang=en&region=us"
     },
     {
       "id": "espn:401408925",
@@ -2093,6 +2264,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600025373/competitions/401783435?lang=en&region=us"
     },
     {
+      "id": "espn:401828696",
+      "date": "2021-05-15T04:00:00+00:00",
+      "event": "Dominium Fighter Championship 5",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5310567",
+        "5310953"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Vitor Souza"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600022616/competitions/401828696?lang=en&region=us"
+    },
+    {
       "id": "espn:401648955",
       "date": "2021-05-22T04:00:00+00:00",
       "event": "Open Fighting Championship 4",
@@ -2148,6 +2338,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600004801/competitions/401326940?lang=en&region=us"
+    },
+    {
+      "id": "espn:401424871",
+      "date": "2021-06-05T16:00:00+00:00",
+      "event": "Eternal MMA 60",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4997217",
+        "5001014"
+      ],
+      "names": [
+        "Steve Erceg",
+        "Cody Haddon"
+      ],
+      "winner_id": "4997217",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600018028/competitions/401424871?lang=en&region=us"
     },
     {
       "id": "espn:401331879",
@@ -2549,6 +2758,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600018211/competitions/401822382?lang=en&region=us"
     },
     {
+      "id": "espn:401828697",
+      "date": "2021-11-27T05:00:00+00:00",
+      "event": "Golden MMA 3",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5310567",
+        "5310954"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "William Fernandes"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056151/competitions/401828697?lang=en&region=us"
+    },
+    {
       "id": "espn:401384686",
       "date": "2021-12-04T00:00:00+00:00",
       "event": "Bellator 272: Pettis vs. Horiguchi",
@@ -2680,6 +2908,25 @@
       "outcome": "DECISIVE",
       "method": "Decision - Split",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600023038/competitions/401565020?lang=en&region=us"
+    },
+    {
+      "id": "espn:401524208",
+      "date": "2022-03-05T01:00:00+00:00",
+      "event": "Cage Warriors 133",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4763836",
+        "4917037"
+      ],
+      "names": [
+        "Roberto Hernandez",
+        "Ethyn Ewing"
+      ],
+      "winner_id": "4763836",
+      "outcome": "DECISIVE",
+      "method": "Submission (Heel Hook)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/cage-warriors/events/600014647/competitions/401524208?lang=en&region=us"
     },
     {
       "id": "espn:401613936",
@@ -2948,6 +3195,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/cage-warriors/events/600018492/competitions/401498587?lang=en&region=us"
     },
     {
+      "id": "espn:401682319",
+      "date": "2022-05-29T04:00:00+00:00",
+      "event": "Eternal MMA 66",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5001014",
+        "5207784"
+      ],
+      "names": [
+        "Cody Haddon",
+        "Jarrett Wilbraham"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047336/competitions/401682319?lang=en&region=us"
+    },
+    {
       "id": "espn:401655907",
       "date": "2022-06-25T04:00:00+00:00",
       "event": "RCC: Intro 21",
@@ -3022,6 +3288,44 @@
       "outcome": "DECISIVE",
       "method": "Submission (Heel Hook)",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055229/competitions/401801821?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828698",
+      "date": "2022-07-30T04:00:00+00:00",
+      "event": "Dominium Fighter Championship 11",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5310567",
+        "5310955"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Diego Souza"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054874/competitions/401828698?lang=en&region=us"
+    },
+    {
+      "id": "espn:401794172",
+      "date": "2022-08-06T04:00:00+00:00",
+      "event": "Caribbean FC 8: Wester vs. Otalora",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5292022",
+        "5292024"
+      ],
+      "names": [
+        "Damian Pinas",
+        "Jeandrick Croes"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055008/competitions/401794172?lang=en&region=us"
     },
     {
       "id": "espn:401673793",
@@ -3138,6 +3442,44 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600044977/competitions/401655906?lang=en&region=us"
     },
     {
+      "id": "espn:401682318",
+      "date": "2022-09-30T04:00:00+00:00",
+      "event": "Rogue MMA 4",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5001014",
+        "5216457"
+      ],
+      "names": [
+        "Cody Haddon",
+        "Dong Il Kim"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "TKO (Strikes)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047335/competitions/401682318?lang=en&region=us"
+    },
+    {
+      "id": "espn:401911730",
+      "date": "2022-10-08T04:00:00+00:00",
+      "event": "Open Fight Chile 1",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399285"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "John Alvarez"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "TKO (Knee)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600061278/competitions/401911730?lang=en&region=us"
+    },
+    {
       "id": "espn:401677165",
       "date": "2022-10-15T04:00:00+00:00",
       "event": "HMMA 5: Hexagone MMA",
@@ -3155,6 +3497,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600043542/competitions/401677165?lang=en&region=us"
+    },
+    {
+      "id": "espn:401794173",
+      "date": "2022-11-05T04:00:00+00:00",
+      "event": "Aruba Fighting Championship 11",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5292022",
+        "5292025"
+      ],
+      "names": [
+        "Damian Pinas",
+        "Julio Cesar"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055009/competitions/401794173?lang=en&region=us"
     },
     {
       "id": "espn:401801822",
@@ -3252,6 +3613,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600044976/competitions/401655905?lang=en&region=us"
     },
     {
+      "id": "espn:401911729",
+      "date": "2022-11-18T05:00:00+00:00",
+      "event": "FFC 55: Navarrete vs. Lanskoi",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399284"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "Miguel Angel Fierro"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600034333/competitions/401911729?lang=en&region=us"
+    },
+    {
       "id": "espn:401497753",
       "date": "2022-11-19T02:00:00+00:00",
       "event": "Bellator 288: Nemkov vs. Anderson 2",
@@ -3347,6 +3727,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600036532/competitions/401752413?lang=en&region=us"
     },
     {
+      "id": "espn:401774645",
+      "date": "2022-12-17T05:00:00+00:00",
+      "event": "Elitemind MMA: Adrenalina Series 2",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5282842",
+        "5282844"
+      ],
+      "names": [
+        "Chris Ewert",
+        "Lucas Murillo"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054157/competitions/401774645?lang=en&region=us"
+    },
+    {
       "id": "espn:401679183",
       "date": "2022-12-27T05:00:00+00:00",
       "event": "Velikoross: Velikoross 2",
@@ -3366,6 +3765,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046945/competitions/401679183?lang=en&region=us"
     },
     {
+      "id": "espn:401774646",
+      "date": "2023-01-15T05:00:00+00:00",
+      "event": "R2B Fight 4: Circus Fight",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5282842",
+        "5282845"
+      ],
+      "names": [
+        "Chris Ewert",
+        "Hector Anibal Avellaneda"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054158/competitions/401774646?lang=en&region=us"
+    },
+    {
       "id": "espn:401677164",
       "date": "2023-01-22T05:00:00+00:00",
       "event": "Hexagone MMA 6",
@@ -3383,6 +3801,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600033292/competitions/401677164?lang=en&region=us"
+    },
+    {
+      "id": "espn:401834078",
+      "date": "2023-01-29T02:00:00+00:00",
+      "event": "Up Next Fighting 4",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "3089421",
+        "4917037"
+      ],
+      "names": [
+        "James Acosta",
+        "Ethyn Ewing"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600030373/competitions/401834078?lang=en&region=us"
     },
     {
       "id": "espn:401830790",
@@ -3575,6 +4012,44 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046946/competitions/401679184?lang=en&region=us"
     },
     {
+      "id": "espn:401774647",
+      "date": "2023-03-18T04:00:00+00:00",
+      "event": "Ragnarok Combate 5",
+      "promotion": "non_ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5282842",
+        "5282846"
+      ],
+      "names": [
+        "Chris Ewert",
+        "Luis Avila"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054159/competitions/401774647?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828699",
+      "date": "2023-03-18T04:00:00+00:00",
+      "event": "Ragnarok Combate 5",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5310567",
+        "5310956"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Javier Valdebenito"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "TKO (Doctor Stoppage)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054159/competitions/401828699?lang=en&region=us"
+    },
+    {
       "id": "espn:401935770",
       "date": "2023-03-18T12:00:00+00:00",
       "event": "UAE Warriors 39",
@@ -3668,6 +4143,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600052322/competitions/401739412?lang=en&region=us"
+    },
+    {
+      "id": "espn:401794174",
+      "date": "2023-04-01T04:00:00+00:00",
+      "event": "Madness Fighting Competition 4",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5292022",
+        "5292026"
+      ],
+      "names": [
+        "Damian Pinas",
+        "Sebastian Villalobos"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "Submission (D'Arce Choke)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055010/competitions/401794174?lang=en&region=us"
     },
     {
       "id": "espn:401608841",
@@ -3801,6 +4295,25 @@
       "outcome": "DECISIVE",
       "method": "TKO (Knees and Punches)",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055015/competitions/401793726?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828700",
+      "date": "2023-06-10T16:00:00+00:00",
+      "event": "Ragnarok Combate 6",
+      "promotion": "non_ufc",
+      "weight": "Flyweight",
+      "athlete_ids": [
+        "4918072",
+        "5310567"
+      ],
+      "names": [
+        "Alfredo Muaiad",
+        "Roque Concei\u00e7\u00e3o"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600037395/competitions/401828700?lang=en&region=us"
     },
     {
       "id": "espn:401677163",
@@ -3993,6 +4506,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047301/competitions/401801824?lang=en&region=us"
     },
     {
+      "id": "espn:401682317",
+      "date": "2023-08-18T04:00:00+00:00",
+      "event": "Hex Fight Series 27",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "3089312",
+        "5001014"
+      ],
+      "names": [
+        "Raja Shippen",
+        "Cody Haddon"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "KO (Knee)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047334/competitions/401682317?lang=en&region=us"
+    },
+    {
       "id": "espn:401648951",
       "date": "2023-08-19T02:00:00+00:00",
       "event": "LFA 165: Compton vs. Valente",
@@ -4010,6 +4542,44 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600035998/competitions/401648951?lang=en&region=us"
+    },
+    {
+      "id": "espn:401834079",
+      "date": "2023-08-24T04:00:00+00:00",
+      "event": "Fight Club OC",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4917037",
+        "5326319"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Elijah Ozuna"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056766/competitions/401834079?lang=en&region=us"
+    },
+    {
+      "id": "espn:401911728",
+      "date": "2023-08-26T04:00:00+00:00",
+      "event": "Next Level Fight Club 15",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5083387",
+        "5399264"
+      ],
+      "names": [
+        "Adrian Haly",
+        "Nilson Rojas"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600059660/competitions/401911728?lang=en&region=us"
     },
     {
       "id": "espn:401874344",
@@ -4126,6 +4696,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600053697/competitions/401766314?lang=en&region=us"
     },
     {
+      "id": "espn:401774648",
+      "date": "2023-09-23T04:00:00+00:00",
+      "event": "Combate Global: Slice vs. Ewert",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4053451",
+        "5282842"
+      ],
+      "names": [
+        "Jimmie Pace Jr.",
+        "Chris Ewert"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600050012/competitions/401774648?lang=en&region=us"
+    },
+    {
       "id": "espn:401580209",
       "date": "2023-09-23T20:00:00+00:00",
       "event": "Bellator 299: Eblen vs. Edwards",
@@ -4202,6 +4791,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046058/competitions/401673791?lang=en&region=us"
     },
     {
+      "id": "espn:401834080",
+      "date": "2023-10-07T04:00:00+00:00",
+      "event": "Lights Out Xtreme Fighting 11",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4917037",
+        "5219924"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Ulysses Molina"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056767/competitions/401834080?lang=en&region=us"
+    },
+    {
       "id": "espn:401679186",
       "date": "2023-10-14T04:00:00+00:00",
       "event": "North-West Power Alliance: Storm on the Neva - Judgment Day",
@@ -4238,6 +4846,25 @@
       "outcome": "DECISIVE",
       "method": "Submission (Rear Naked Choke)",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600049681/competitions/401873456?lang=en&region=us"
+    },
+    {
+      "id": "espn:401819754",
+      "date": "2023-10-21T00:00:00+00:00",
+      "event": "CES 75: Rosa vs. Gary",
+      "promotion": "non_ufc",
+      "weight": "Light Heavyweight",
+      "athlete_ids": [
+        "5080867",
+        "5307124"
+      ],
+      "names": [
+        "Turner Williams",
+        "Quentin Pasley"
+      ],
+      "winner_id": "5307124",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ces/events/600039373/competitions/401819754?lang=en&region=us"
     },
     {
       "id": "espn:401819806",
@@ -4354,6 +4981,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/bellator/events/600038412/competitions/401598792?lang=en&region=us"
     },
     {
+      "id": "espn:401834081",
+      "date": "2023-11-18T05:00:00+00:00",
+      "event": "Lights Out Xtreme Fighting 12",
+      "promotion": "non_ufc",
+      "weight": "Catchweight",
+      "athlete_ids": [
+        "4917037",
+        "5326320"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Anthony Parham Jr."
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600048502/competitions/401834081?lang=en&region=us"
+    },
+    {
       "id": "espn:401822387",
       "date": "2023-11-25T05:00:00+00:00",
       "event": "Fight Club Rush 18",
@@ -4371,6 +5017,44 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600046513/competitions/401822387?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828701",
+      "date": "2023-11-25T05:00:00+00:00",
+      "event": "Jungle Fight 122",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4202756",
+        "5310567"
+      ],
+      "names": [
+        "Denis Araujo",
+        "Roque Concei\u00e7\u00e3o"
+      ],
+      "winner_id": "4202756",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054312/competitions/401828701?lang=en&region=us"
+    },
+    {
+      "id": "espn:401794175",
+      "date": "2023-11-26T05:00:00+00:00",
+      "event": "Aruba Fighting Championship:  Never Back Down",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5292022",
+        "5292027"
+      ],
+      "names": [
+        "Damian Pinas",
+        "Leonardo Ruiz"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055011/competitions/401794175?lang=en&region=us"
     },
     {
       "id": "espn:401830792",
@@ -4639,6 +5323,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600059742/competitions/401873690?lang=en&region=us"
     },
     {
+      "id": "espn:401682316",
+      "date": "2024-03-02T05:00:00+00:00",
+      "event": "Hex Fight Series 29",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5001013",
+        "5001014"
+      ],
+      "names": [
+        "Paul Loga",
+        "Cody Haddon"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "Submission (Rear Naked Choke)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047333/competitions/401682316?lang=en&region=us"
+    },
+    {
       "id": "espn:401648938",
       "date": "2024-03-09T03:00:00+00:00",
       "event": "LFA 178: Satybaldiev vs. Assis",
@@ -4694,6 +5397,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600060690/competitions/401890235?lang=en&region=us"
+    },
+    {
+      "id": "espn:401794176",
+      "date": "2024-03-29T04:00:00+00:00",
+      "event": "Shooto Brazil 121: Perea vs. Honorato",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5044375",
+        "5292022"
+      ],
+      "names": [
+        "Italo Gomes",
+        "Damian Pinas"
+      ],
+      "winner_id": "5044375",
+      "outcome": "DECISIVE",
+      "method": "DQ (Illegal Kick)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600048581/competitions/401794176?lang=en&region=us"
     },
     {
       "id": "espn:401699009",
@@ -4770,6 +5492,25 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047303/competitions/401801826?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828702",
+      "date": "2024-04-28T04:00:00+00:00",
+      "event": "Demo Fight 19",
+      "promotion": "non_ufc",
+      "weight": "Flyweight",
+      "athlete_ids": [
+        "5310567",
+        "5310957"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Lukas Natan"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047303/competitions/401828702?lang=en&region=us"
     },
     {
       "id": "espn:401655687",
@@ -4943,6 +5684,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600053700/competitions/401766320?lang=en&region=us"
     },
     {
+      "id": "espn:401794177",
+      "date": "2024-06-29T04:00:00+00:00",
+      "event": "Victory Extreme Fighting Championship: Night 2 Remember",
+      "promotion": "non_ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "4916267",
+        "5292022"
+      ],
+      "names": [
+        "Carlos Matos",
+        "Damian Pinas"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055012/competitions/401794177?lang=en&region=us"
+    },
+    {
       "id": "espn:401783439",
       "date": "2024-07-12T04:00:00+00:00",
       "event": "LFA 188: Sweeney vs. Do Nascimento",
@@ -5000,6 +5760,63 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600046020/competitions/401678841?lang=en&region=us"
     },
     {
+      "id": "espn:401774649",
+      "date": "2024-07-21T04:00:00+00:00",
+      "event": "Open Fight Latam 9",
+      "promotion": "non_ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5265933",
+        "5282842"
+      ],
+      "names": [
+        "Matias Iba\u00f1ez",
+        "Chris Ewert"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054160/competitions/401774649?lang=en&region=us"
+    },
+    {
+      "id": "espn:401911727",
+      "date": "2024-07-21T04:00:00+00:00",
+      "event": "Open Fight Latam 9",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399283"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "William Rocha"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "TKO (Ground and Pound)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054160/competitions/401911727?lang=en&region=us"
+    },
+    {
+      "id": "espn:401834082",
+      "date": "2024-07-27T04:00:00+00:00",
+      "event": "LXF 18: Lights Out Xtreme Fighting 18",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4917037",
+        "5326321"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Brandon Gonzalez"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055956/competitions/401834082?lang=en&region=us"
+    },
+    {
       "id": "espn:401873458",
       "date": "2024-07-28T04:00:00+00:00",
       "event": "UAE Warriors 52",
@@ -5055,6 +5872,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054398/competitions/401812307?lang=en&region=us"
+    },
+    {
+      "id": "espn:401693511",
+      "date": "2024-08-20T23:00:00+00:00",
+      "event": "Dana White's Contender Series: Season 8, Week 2",
+      "promotion": "dwcs",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "5001014",
+        "5144174"
+      ],
+      "names": [
+        "Cody Haddon",
+        "Billy Brand"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "Submission",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600047773/competitions/401693511?lang=en&region=us"
     },
     {
       "id": "espn:401706845",
@@ -5171,6 +6007,44 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055866/competitions/401822389?lang=en&region=us"
     },
     {
+      "id": "espn:401828703",
+      "date": "2024-09-14T04:00:00+00:00",
+      "event": "Ragnarok MMA 18",
+      "promotion": "non_ufc",
+      "weight": "Flyweight",
+      "athlete_ids": [
+        "5310567",
+        "5310959"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Matias Jara"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "Technical Submission (Kneebar)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056152/competitions/401828703?lang=en&region=us"
+    },
+    {
+      "id": "espn:401794218",
+      "date": "2024-09-20T04:00:00+00:00",
+      "event": "Shooto Brazil 125: Gadelha vs. Soares",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5074270",
+        "5292022"
+      ],
+      "names": [
+        "Jhony Gregory",
+        "Damian Pinas"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055013/competitions/401794218?lang=en&region=us"
+    },
+    {
       "id": "espn:401724936",
       "date": "2024-09-21T17:30:00+00:00",
       "event": "Cage Warriors 178",
@@ -5266,6 +6140,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054313/competitions/401890237?lang=en&region=us"
     },
     {
+      "id": "espn:401776210",
+      "date": "2024-10-06T04:00:00+00:00",
+      "event": "Fury Fighting Championship 97",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4565638",
+        "5282842"
+      ],
+      "names": [
+        "Aaron Chambers",
+        "Chris Ewert"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600053624/competitions/401776210?lang=en&region=us"
+    },
+    {
       "id": "espn:401724479",
       "date": "2024-10-09T00:00:00+00:00",
       "event": "Dana White's Contender Series: Season 8, Week 9",
@@ -5304,6 +6197,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600053692/competitions/401793728?lang=en&region=us"
     },
     {
+      "id": "espn:401720685",
+      "date": "2024-10-12T20:00:00+00:00",
+      "event": "UFC Fight Night: Royval vs. Taira",
+      "promotion": "ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4815973",
+        "5001014"
+      ],
+      "names": [
+        "Dan Argueta",
+        "Cody Haddon"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600049121/competitions/401720685?lang=en&region=us"
+    },
+    {
       "id": "espn:401916281",
       "date": "2024-10-19T04:00:00+00:00",
       "event": "Vendetta Fight Nights 41",
@@ -5340,6 +6252,25 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600052321/competitions/401879442?lang=en&region=us"
+    },
+    {
+      "id": "espn:401834083",
+      "date": "2024-10-26T04:00:00+00:00",
+      "event": "Lights Out Xtreme Fighting 20",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4917037",
+        "5127796"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Brandon Carrillo"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055955/competitions/401834083?lang=en&region=us"
     },
     {
       "id": "espn:401830795",
@@ -5418,6 +6349,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055123/competitions/401822673?lang=en&region=us"
     },
     {
+      "id": "espn:401794219",
+      "date": "2024-12-13T05:00:00+00:00",
+      "event": "Shooto Brazil 127: Magon vs. Santos",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4896555",
+        "5292022"
+      ],
+      "names": [
+        "Wesley da Silva Marques",
+        "Damian Pinas"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055034/competitions/401794219?lang=en&region=us"
+    },
+    {
       "id": "espn:401731923",
       "date": "2024-12-15T03:00:00+00:00",
       "event": "UFC Fight Night: Covington vs. Buckley",
@@ -5475,6 +6425,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ofc/events/600051621/competitions/401735819?lang=en&region=us"
     },
     {
+      "id": "espn:401776211",
+      "date": "2025-01-12T05:00:00+00:00",
+      "event": "Fury Fighting Championship 100",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5282842",
+        "5282848"
+      ],
+      "names": [
+        "Chris Ewert",
+        "Reese Watkins"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054161/competitions/401776211?lang=en&region=us"
+    },
+    {
       "id": "espn:401748521",
       "date": "2025-01-25T16:00:00+00:00",
       "event": "PFL Champions Series Dubai: Nurmagomedov vs. Hughes",
@@ -5492,6 +6461,25 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/pfl/events/600052645/competitions/401748521?lang=en&region=us"
+    },
+    {
+      "id": "espn:401834084",
+      "date": "2025-01-26T02:00:00+00:00",
+      "event": "LFA 200: Johns vs. Douglas",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4917037",
+        "5326322"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Santos Verdinez"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO (Head Kick)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600053225/competitions/401834084?lang=en&region=us"
     },
     {
       "id": "espn:401882015",
@@ -5684,6 +6672,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/cage-warriors/events/600056253/competitions/401830359?lang=en&region=us"
     },
     {
+      "id": "espn:401819753",
+      "date": "2025-03-22T04:00:00+00:00",
+      "event": "LFA 204: Cunha vs. Freeman",
+      "promotion": "non_ufc",
+      "weight": "Light Heavyweight",
+      "athlete_ids": [
+        "5307124",
+        "5307402"
+      ],
+      "names": [
+        "Quentin Pasley",
+        "Reylan Gracie"
+      ],
+      "winner_id": "5307124",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600055748/competitions/401819753?lang=en&region=us"
+    },
+    {
       "id": "espn:401812308",
       "date": "2025-03-23T04:00:00+00:00",
       "event": "Anthony Pettis FC 16: Milwaukee Fight Night 7",
@@ -5701,6 +6708,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054102/competitions/401812308?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828704",
+      "date": "2025-03-23T04:00:00+00:00",
+      "event": "Copa Montanha Fight 11",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5310567",
+        "5310961"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Marc\u00e9u Pasin"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056153/competitions/401828704?lang=en&region=us"
     },
     {
       "id": "espn:401822674",
@@ -6140,6 +7166,44 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055569/competitions/401812311?lang=en&region=us"
     },
     {
+      "id": "espn:401819752",
+      "date": "2025-08-09T04:00:00+00:00",
+      "event": "CES 81: Carvalho vs. Bohn",
+      "promotion": "non_ufc",
+      "weight": "Light Heavyweight",
+      "athlete_ids": [
+        "3918992",
+        "5307124"
+      ],
+      "names": [
+        "Jerell Nettles",
+        "Quentin Pasley"
+      ],
+      "winner_id": "5307124",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055747/competitions/401819752?lang=en&region=us"
+    },
+    {
+      "id": "espn:401793735",
+      "date": "2025-08-12T23:00:00+00:00",
+      "event": "Dana White's Contender Series: Season 9, Week 1",
+      "promotion": "dwcs",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5147207",
+        "5282842"
+      ],
+      "names": [
+        "Yuri Panferov",
+        "Chris Ewert"
+      ],
+      "winner_id": "5147207",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600055020/competitions/401793735?lang=en&region=us"
+    },
+    {
       "id": "espn:401879444",
       "date": "2025-08-16T04:00:00+00:00",
       "event": "BetCity Fight Nights 127: Vartanyan vs Aliev",
@@ -6157,6 +7221,25 @@
       "outcome": "DECISIVE",
       "method": "Submission (North-South Choke)",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600060405/competitions/401879444?lang=en&region=us"
+    },
+    {
+      "id": "espn:401911726",
+      "date": "2025-08-21T04:00:00+00:00",
+      "event": "FFC 94: Llontop vs. Brasil",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399282"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "Wallafy Fernandes"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "TKO (Punches)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600061277/competitions/401911726?lang=en&region=us"
     },
     {
       "id": "espn:401842916",
@@ -6368,6 +7451,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600055031/competitions/401819851?lang=en&region=us"
     },
     {
+      "id": "espn:401794771",
+      "date": "2025-10-01T00:00:00+00:00",
+      "event": "Dana White's Contender Series: Season 9, Week 8",
+      "promotion": "dwcs",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5144075",
+        "5292022"
+      ],
+      "names": [
+        "Vitor Costa",
+        "Damian Pinas"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "TKO - Doctor's Stoppage",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600055033/competitions/401794771?lang=en&region=us"
+    },
+    {
       "id": "espn:401813470",
       "date": "2025-10-03T15:30:00+00:00",
       "event": "PFL Champions Series Dubai: Nurmagomedov vs. Hughes 2",
@@ -6385,6 +7487,25 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/pfl/events/600055484/competitions/401813470?lang=en&region=us"
+    },
+    {
+      "id": "espn:401828741",
+      "date": "2025-10-08T00:00:00+00:00",
+      "event": "Dana White's Contender Series: Season 9, Week 9",
+      "promotion": "dwcs",
+      "weight": "Flyweight",
+      "athlete_ids": [
+        "5289578",
+        "5310567"
+      ],
+      "names": [
+        "Imanol Rodriguez",
+        "Roque Concei\u00e7\u00e3o"
+      ],
+      "winner_id": "5289578",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600055054/competitions/401828741?lang=en&region=us"
     },
     {
       "id": "espn:401830384",
@@ -6520,6 +7641,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600056045/competitions/401831790?lang=en&region=us"
     },
     {
+      "id": "espn:401834085",
+      "date": "2025-11-07T05:00:00+00:00",
+      "event": "Urijah Faber's A1 Combat 32",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4917037",
+        "5144174"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Billy Brand"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO (Punch)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600056768/competitions/401834085?lang=en&region=us"
+    },
+    {
       "id": "espn:401903484",
       "date": "2025-11-07T05:00:00+00:00",
       "event": "Hexagone MMA 36",
@@ -6575,6 +7715,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600059745/competitions/401916284?lang=en&region=us"
+    },
+    {
+      "id": "espn:401834075",
+      "date": "2025-11-16T01:00:00+00:00",
+      "event": "UFC 322: Della Maddalena vs. Makhachev",
+      "promotion": "ufc",
+      "weight": "Featherweight",
+      "athlete_ids": [
+        "4917037",
+        "5212854"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Malcolm Wellmaker"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600055729/competitions/401834075?lang=en&region=us"
     },
     {
       "id": "espn:401830350",
@@ -6748,6 +7907,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600062942/competitions/401935772?lang=en&region=us"
     },
     {
+      "id": "espn:401847043",
+      "date": "2026-02-28T22:00:00+00:00",
+      "event": "UFC Fight Night: Moreno vs. Kavanagh",
+      "promotion": "ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5057023",
+        "5292022"
+      ],
+      "names": [
+        "Wes Schultz",
+        "Damian Pinas"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600057330/competitions/401847043?lang=en&region=us"
+    },
+    {
       "id": "espn:401847041",
       "date": "2026-03-01T01:00:00+00:00",
       "event": "UFC Fight Night: Moreno vs. Kavanagh",
@@ -6919,6 +8097,44 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600057366/competitions/401855750?lang=en&region=us"
     },
     {
+      "id": "espn:401928679",
+      "date": "2026-03-30T04:00:00+00:00",
+      "event": "Lemino Shooto Vol. 4",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4391920",
+        "5310567"
+      ],
+      "names": [
+        "Yamato Fujita",
+        "Roque Concei\u00e7\u00e3o"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600059248/competitions/401928679?lang=en&region=us"
+    },
+    {
+      "id": "espn:401862302",
+      "date": "2026-04-05T00:00:00+00:00",
+      "event": "UFC Fight Night: Moicano vs. Duncan",
+      "promotion": "ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4917037",
+        "5076593"
+      ],
+      "names": [
+        "Ethyn Ewing",
+        "Rafael Estevam"
+      ],
+      "winner_id": "4917037",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600058693/competitions/401862302?lang=en&region=us"
+    },
+    {
       "id": "espn:401903487",
       "date": "2026-04-11T04:00:00+00:00",
       "event": "Hexagone MMA 43",
@@ -6993,6 +8209,25 @@
       "outcome": "DECISIVE",
       "method": "Submission",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600058948/competitions/401869835?lang=en&region=us"
+    },
+    {
+      "id": "espn:401859978",
+      "date": "2026-05-30T08:00:00+00:00",
+      "event": "UFC Fight Night: Song vs. Figueiredo",
+      "promotion": "ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4389085",
+        "5001014"
+      ],
+      "names": [
+        "Aoriqileng",
+        "Cody Haddon"
+      ],
+      "winner_id": "5001014",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600058517/competitions/401859978?lang=en&region=us"
     },
     {
       "id": "espn:401867213",
@@ -7090,6 +8325,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600062940/competitions/401935761?lang=en&region=us"
     },
     {
+      "id": "espn:401873379",
+      "date": "2026-07-11T21:00:00+00:00",
+      "event": "UFC 329: McGregor vs. Holloway 2",
+      "promotion": "ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5144068",
+        "5292022"
+      ],
+      "names": [
+        "Cesar Almeida",
+        "Damian Pinas"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600059148/competitions/401873379?lang=en&region=us"
+    },
+    {
       "id": "espn:401873378",
       "date": "2026-07-11T23:00:00+00:00",
       "event": "UFC 329: McGregor vs. Holloway 2",
@@ -7107,6 +8361,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600059148/competitions/401873378?lang=en&region=us"
+    },
+    {
+      "id": "espn:401911665",
+      "date": "2026-07-22T04:00:00+00:00",
+      "event": "Inka FC 59: Guerra en Sudamerica",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5399264",
+        "5399281"
+      ],
+      "names": [
+        "Nilson Rojas",
+        "Gonzalo Hanampa"
+      ],
+      "winner_id": "5399264",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600061276/competitions/401911665?lang=en&region=us"
     },
     {
       "id": "espn:401916285",
@@ -7299,6 +8572,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600059993/competitions/401916275?lang=en&region=us"
     },
     {
+      "id": "espn:401914107",
+      "date": "2026-09-08T23:00:00+00:00",
+      "event": "Dana White's Contender Series: Season 10, Week 5",
+      "promotion": "dwcs",
+      "weight": "Light Heavyweight",
+      "athlete_ids": [
+        "5307124",
+        "5369721"
+      ],
+      "names": [
+        "Quentin Pasley",
+        "Arlind Berisha"
+      ],
+      "winner_id": "5307124",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600060736/competitions/401914107?lang=en&region=us"
+    },
+    {
       "id": "espn:401914463",
       "date": "2026-09-12T18:00:00+00:00",
       "event": "Noche UFC: Silva vs. Delgado",
@@ -7373,6 +8665,44 @@
       "outcome": "DQ",
       "method": "DQ",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600061266/competitions/401914465?lang=en&region=us"
+    },
+    {
+      "id": "espn:401912277",
+      "date": "2026-10-03T22:00:00+00:00",
+      "event": "UFC 332: Silva vs. Wang",
+      "promotion": "ufc",
+      "weight": "Middleweight",
+      "athlete_ids": [
+        "5211225",
+        "5292022"
+      ],
+      "names": [
+        "Andrey Pulyaev",
+        "Damian Pinas"
+      ],
+      "winner_id": "5292022",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600061182/competitions/401912277?lang=en&region=us"
+    },
+    {
+      "id": "espn:401928604",
+      "date": "2026-10-06T23:00:00+00:00",
+      "event": "Dana White's Contender Series: Season 10, Week 9",
+      "promotion": "dwcs",
+      "weight": "Flyweight",
+      "athlete_ids": [
+        "5310567",
+        "5455115"
+      ],
+      "names": [
+        "Roque Concei\u00e7\u00e3o",
+        "Alexander Chavez"
+      ],
+      "winner_id": "5310567",
+      "outcome": "DECISIVE",
+      "method": "Submission",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600060740/competitions/401928604?lang=en&region=us"
     },
     {
       "id": "espn:401927853",
