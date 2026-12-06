@@ -47,9 +47,9 @@
     }
   ],
   "bets": [],
-  "generated_at": "2026-12-05T19:21:23.942455+00:00",
+  "generated_at": "2026-12-06T19:21:37.822772+00:00",
   "version": "cfb-1.0.0",
-  "training_results": 8174,
+  "training_results": 8188,
   "chronological_holdouts": {
     "2025": {
       "games": 1661,
@@ -61,13 +61,13 @@
       "margin_interval80_coverage": 0.8061408789885611
     },
     "2026": {
-      "games": 1599,
-      "winner_brier": 0.18932980487804874,
-      "winner_log_loss": 0.5580042679761419,
-      "winner_accuracy": 0.716072545340838,
-      "margin_mae": 14.826423545966227,
-      "total_mae": 13.208783458411506,
-      "margin_interval80_coverage": 0.7948717948717948
+      "games": 1613,
+      "winner_brier": 0.18886668579510227,
+      "winner_log_loss": 0.5570226127891671,
+      "winner_accuracy": 0.717296962182269,
+      "margin_mae": 14.802873527588346,
+      "total_mae": 13.224362678239306,
+      "margin_interval80_coverage": 0.7947923124612524
     }
   }
 }
