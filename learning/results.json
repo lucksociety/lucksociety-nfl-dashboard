@@ -1431,11 +1431,67 @@
   ],
   "source": "data/weeks/2026_w12.json"
  },
+ "2026_13_CIN_CLE": {
+  "label": "H",
+  "scores": [
+   27,
+   10
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_DET_ATL": {
+  "label": "A",
+  "scores": [
+   12,
+   20
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_GB_NO": {
+  "label": "A",
+  "scores": [
+   20,
+   33
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_JAX_CHI": {
+  "label": "H",
+  "scores": [
+   27,
+   9
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
  "2026_13_KC_LA": {
   "label": "A",
   "scores": [
    10,
    17
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_LAC_TB": {
+  "label": "H",
+  "scores": [
+   20,
+   12
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_SF_NYG": {
+  "label": "A",
+  "scores": [
+   23,
+   33
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_WAS_TEN": {
+  "label": "H",
+  "scores": [
+   27,
+   20
   ],
   "source": "data/weeks/2026_w13.json"
  }

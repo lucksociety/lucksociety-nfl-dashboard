@@ -1,13 +1,13 @@
 {
   "settled_by_model_and_market": {
     "nfl-v6 / confidence-first-calibration-stress-v2 / spreads": {
-      "n": 20,
-      "wins": 14,
-      "win_rate": 0.7,
-      "mean_probability": 0.7314325,
-      "brier": 0.196514159315,
-      "log_loss": 0.5789967930879957,
-      "flat_cost_roi": 0.03936035730599839,
+      "n": 23,
+      "wins": 16,
+      "win_rate": 0.6956521739130435,
+      "mean_probability": 0.7377373913043478,
+      "brier": 0.19251259132173915,
+      "log_loss": 0.5662822322386613,
+      "flat_cost_roi": 0.012395980036772152,
       "reliability": [
         {
           "lower_exclusive": 0.5,
@@ -19,23 +19,23 @@
         {
           "lower_exclusive": 0.6,
           "upper_inclusive": 0.7,
-          "n": 8,
-          "mean_probability": 0.642035,
-          "win_rate": 0.5
+          "n": 9,
+          "mean_probability": 0.6443577777777778,
+          "win_rate": 0.4444444444444444
         },
         {
           "lower_exclusive": 0.7,
           "upper_inclusive": 0.8,
-          "n": 4,
-          "mean_probability": 0.7606975,
-          "win_rate": 0.75
+          "n": 5,
+          "mean_probability": 0.765566,
+          "win_rate": 0.8
         },
         {
           "lower_exclusive": 0.8,
           "upper_inclusive": 0.9,
-          "n": 7,
-          "mean_probability": 0.8451114285714286,
-          "win_rate": 0.8571428571428571
+          "n": 8,
+          "mean_probability": 0.85088875,
+          "win_rate": 0.875
         }
       ],
       "calibration_status": "monitor_only_no_automatic_probability_changes",
@@ -46,19 +46,26 @@
       }
     },
     "nfl-v6 / confidence-first-calibration-stress-v2 / totals": {
-      "n": 5,
-      "wins": 5,
+      "n": 6,
+      "wins": 6,
       "win_rate": 1,
-      "mean_probability": 0.770716,
-      "brier": 0.06534668412,
-      "log_loss": 0.2715070496639574,
-      "flat_cost_roi": 0.4273877117917356,
+      "mean_probability": 0.760655,
+      "brier": 0.06843842385,
+      "log_loss": 0.2832554534973063,
+      "flat_cost_roi": 0.4858519143793099,
       "reliability": [
         {
           "lower_exclusive": 0.6,
           "upper_inclusive": 0.7,
           "n": 2,
           "mean_probability": 0.63884,
+          "win_rate": 1
+        },
+        {
+          "lower_exclusive": 0.7,
+          "upper_inclusive": 0.8,
+          "n": 1,
+          "mean_probability": 0.71035,
           "win_rate": 1
         },
         {
@@ -85,23 +92,23 @@
     }
   },
   "model_vs_market": {
-    "n": 31,
-    "model_log_loss": 0.6352019254390558,
-    "market_log_loss": 0.5984451046604775,
-    "log_loss_diff": 0.036756820778578336,
-    "log_loss_diff_se": 0.03705376471278977,
-    "model_accuracy": 0.5483870967741935,
-    "market_accuracy": 0.6774193548387096,
+    "n": 38,
+    "model_log_loss": 0.6378837014717835,
+    "market_log_loss": 0.5992371490982182,
+    "log_loss_diff": 0.03864655237356532,
+    "log_loss_diff_se": 0.03163829276994842,
+    "model_accuracy": 0.5526315789473685,
+    "market_accuracy": 0.6842105263157895,
     "disagree_over_5pts": {
-      "n": 23,
-      "model_side_won": 0.2608695652173913,
-      "model_said": 0.42877652173913045,
-      "market_said": 0.3176086956521739
+      "n": 27,
+      "model_side_won": 0.25925925925925924,
+      "model_said": 0.42159148148148146,
+      "market_said": 0.31351851851851853
     },
     "verdict": "too few games to say"
   },
-  "pending_or_ungradable": 0,
+  "pending_or_ungradable": 4,
   "policy": "Delivered primary recommendation only; last pregame publication per event, including NO BET. Not actual trades. No automatic calibration promotion.",
-  "generated_at": "2026-12-05T22:50:45.617393+00:00",
-  "records": 59
+  "generated_at": "2026-12-06T22:56:46.885518+00:00",
+  "records": 71
 }
