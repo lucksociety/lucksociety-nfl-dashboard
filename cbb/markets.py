@@ -16,6 +16,9 @@ TEAM_ALIASES={
  '3229':['VU of Lynchburg Dragons'],'2430':['UNCG Spartans'],'2679':['Voorhees College Tigers'],
  '2824':['Oklahoma Panhandle State Aggies'],'350':['UNCW Seahawks'],'2900':['St. Thomas (MN) Tommies'],
  '2934':['Bakersfield Roadrunners'],'2115':['Central Connecticut State Blue Devils'],
+ '2545':['Southeastern Louisiana Lions'],'2443':['New Orleans Privateers'],
+ '2377':['McNeese State Cowboys'],'111180':['Christendom College Crusaders'],
+ '122196':['York College (NY) Cardinals'],
  '2253':['Grand Canyon Antelopes'],'2547':['Seattle Redhawks'],'124946':['Lincoln (CA) Oaks'],
 }
 
