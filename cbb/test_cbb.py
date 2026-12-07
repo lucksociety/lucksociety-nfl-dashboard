@@ -205,3 +205,19 @@ def test_reviewed_nov12_inventory_aliases_keep_exact_teams_and_kickoff():
     central={**base,'home':'2529','home_name':'Sacred Heart Pioneers','home_aliases':['Sacred Heart Pioneers'],'away':'2115','away_name':'Central Connecticut Blue Devils','away_aliases':['Central Connecticut Blue Devils']}
     assert join_fixture({'title':'Central Connecticut State Blue Devils vs. Sacred Heart Pioneers','start':central['date']},[central])['away']=='2115'
     assert join_fixture({'title':'Johnson & Wales (RI) Wildcats vs. Boston Terriers','start':base['date']},[base])is None
+
+
+@pytest.mark.parametrize('team,official,market', [
+ ('2545','SE Louisiana Lions','Southeastern Louisiana Lions'),
+ ('2443','LSU New Orleans Privateers','New Orleans Privateers'),
+ ('2377','McNeese Cowboys','McNeese State Cowboys'),
+ ('111180','Christendom Crusaders','Christendom College Crusaders'),
+ ('122196','York (NY) Cardinals','York College (NY) Cardinals'),
+])
+def test_dec7_verified_official_team_name_aliases(team,official,market):
+    game=dict(G,home=team,home_name=official,home_aliases=[official])
+    event={'title':market+' vs. Penn Quakers','start':G['date']}
+    assert join_fixture(event,[game])['home']==team
+    assert join_fixture(event,[game,dict(game,id='duplicate')])is None
+    assert join_fixture(dict(event,start='2026-11-12T01:00Z'),[game])is None
+    assert join_fixture(dict(event,title=market+' vs. Unknown Quakers'),[game])is None
