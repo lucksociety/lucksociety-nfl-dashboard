@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshed_at": "2026-12-06T20:56:11.964736+00:00",
+  "refreshed_at": "2026-12-08T02:35:08.500864+00:00",
   "bouts": [
     {
       "id": "espn:211998",
@@ -7983,6 +7983,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600060026/competitions/401890767?lang=en&region=us"
     },
     {
+      "id": "espn:401938989",
+      "date": "2026-03-13T04:00:00+00:00",
+      "event": "LFA 228: Natividad vs. Garcia",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5282842",
+        "5481930"
+      ],
+      "names": [
+        "Chris Ewert",
+        "Andrew Stewart"
+      ],
+      "winner_id": "5481930",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600060026/competitions/401938989?lang=en&region=us"
+    },
+    {
       "id": "espn:401859846",
       "date": "2026-03-14T21:00:00+00:00",
       "event": "UFC Fight Night: Emmett vs. Vallejos",
@@ -8152,6 +8171,25 @@
       "outcome": "DECISIVE",
       "method": "TKO (Injury)",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600060957/competitions/401903487?lang=en&region=us"
+    },
+    {
+      "id": "espn:401938990",
+      "date": "2026-04-25T04:00:00+00:00",
+      "event": "Mexico Fight League 4",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5282842",
+        "5481931"
+      ],
+      "names": [
+        "Chris Ewert",
+        "Walter Luna"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600063354/competitions/401938990?lang=en&region=us"
     },
     {
       "id": "espn:401867333",
@@ -8456,6 +8494,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600060732/competitions/401903468?lang=en&region=us"
+    },
+    {
+      "id": "espn:401938991",
+      "date": "2026-08-15T04:00:00+00:00",
+      "event": "Mexico Fight League 5",
+      "promotion": "non_ufc",
+      "weight": "Light Heavyweight",
+      "athlete_ids": [
+        "4881805",
+        "5282842"
+      ],
+      "names": [
+        "Ricardo Chavez",
+        "Chris Ewert"
+      ],
+      "winner_id": "5282842",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600063355/competitions/401938991?lang=en&region=us"
     },
     {
       "id": "espn:401902724",
