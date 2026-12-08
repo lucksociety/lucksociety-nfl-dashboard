@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshed_at": "2026-12-08T02:35:08.500864+00:00",
+  "refreshed_at": "2026-12-08T23:47:38.179925+00:00",
   "bouts": [
     {
       "id": "espn:211998",
@@ -2074,6 +2074,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600005828/competitions/401565022?lang=en&region=us"
     },
     {
+      "id": "espn:401805761",
+      "date": "2021-01-30T05:00:00+00:00",
+      "event": "Peak Fighting 7",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5145575",
+        "5295622"
+      ],
+      "names": [
+        "John Yannis",
+        "Nico Kambasis"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055358/competitions/401805761?lang=en&region=us"
+    },
+    {
       "id": "espn:401682320",
       "date": "2021-02-14T04:00:00+00:00",
       "event": "Eternal MMA 56",
@@ -2587,6 +2606,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600037956/competitions/401801818?lang=en&region=us"
     },
     {
+      "id": "espn:401805762",
+      "date": "2021-08-29T18:00:00+00:00",
+      "event": "Fury Fighting Championship 49",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5145575",
+        "5295623"
+      ],
+      "names": [
+        "John Yannis",
+        "Eddie Torres"
+      ],
+      "winner_id": "5295623",
+      "outcome": "DECISIVE",
+      "method": "Decision - Split",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600021674/competitions/401805762?lang=en&region=us"
+    },
+    {
       "id": "espn:401608845",
       "date": "2021-10-01T17:00:00+00:00",
       "event": "Cage Warriors 128",
@@ -2889,6 +2927,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600014607/competitions/401398410?lang=en&region=us"
+    },
+    {
+      "id": "espn:401805763",
+      "date": "2022-02-12T01:00:00+00:00",
+      "event": "Fury Fighting Championship 57",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5145575",
+        "5295624"
+      ],
+      "names": [
+        "John Yannis",
+        "Gabriel Echavarry"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600019790/competitions/401805763?lang=en&region=us"
     },
     {
       "id": "espn:401565020",
@@ -3212,6 +3269,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047336/competitions/401682319?lang=en&region=us"
+    },
+    {
+      "id": "espn:401550117",
+      "date": "2022-06-05T04:00:00+00:00",
+      "event": "Fury Fighting Championship 64",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5144320",
+        "5145575"
+      ],
+      "names": [
+        "Cameron Smotherman",
+        "John Yannis"
+      ],
+      "winner_id": "5144320",
+      "outcome": "DECISIVE",
+      "method": "Decision - Split",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600034219/competitions/401550117?lang=en&region=us"
     },
     {
       "id": "espn:401655907",
@@ -3822,6 +3898,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600030373/competitions/401834078?lang=en&region=us"
     },
     {
+      "id": "espn:401805764",
+      "date": "2023-01-29T05:00:00+00:00",
+      "event": "Fury Fighting Championship 73",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5145575",
+        "5295625"
+      ],
+      "names": [
+        "John Yannis",
+        "Thiago Augusto Araujo Macedo"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600035151/competitions/401805764?lang=en&region=us"
+    },
+    {
       "id": "espn:401830790",
       "date": "2023-02-03T17:00:00+00:00",
       "event": "Lux Fight League 30",
@@ -4105,6 +4200,25 @@
       "outcome": "DECISIVE",
       "method": "Decision - Unanimous",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600029592/competitions/401533892?lang=en&region=us"
+    },
+    {
+      "id": "espn:401805765",
+      "date": "2023-03-25T01:00:00+00:00",
+      "event": "Fury Fighting Championship 76",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4684322",
+        "5145575"
+      ],
+      "names": [
+        "Casey Jones",
+        "John Yannis"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600033475/competitions/401805765?lang=en&region=us"
     },
     {
       "id": "espn:401801823",
@@ -4409,6 +4523,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ofc/events/600034712/competitions/401655901?lang=en&region=us"
+    },
+    {
+      "id": "espn:401586969",
+      "date": "2023-07-16T21:30:00+00:00",
+      "event": "Fury Fighting Championship 81",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4875508",
+        "5145575"
+      ],
+      "names": [
+        "Mo Miller",
+        "John Yannis"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "Decision - Split",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600037693/competitions/401586969?lang=en&region=us"
     },
     {
       "id": "espn:401830791",
@@ -4865,6 +4998,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ces/events/600039373/competitions/401819754?lang=en&region=us"
+    },
+    {
+      "id": "espn:401805766",
+      "date": "2023-10-22T04:00:00+00:00",
+      "event": "Fury Challenger Series 8",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "4426320",
+        "5145575"
+      ],
+      "names": [
+        "Eduardo Alvarado",
+        "John Yannis"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "Decision - Split",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600050285/competitions/401805766?lang=en&region=us"
     },
     {
       "id": "espn:401819806",
@@ -5359,6 +5511,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/lfa/events/600043945/competitions/401648938?lang=en&region=us"
+    },
+    {
+      "id": "espn:401805767",
+      "date": "2024-03-10T05:00:00+00:00",
+      "event": "Fury Fighting Championship 87",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5145575",
+        "5295626"
+      ],
+      "names": [
+        "John Yannis",
+        "Gabriel Wanderley"
+      ],
+      "winner_id": "5295626",
+      "outcome": "DECISIVE",
+      "method": "Submission (Rear Naked Choke)",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600047434/competitions/401805767?lang=en&region=us"
     },
     {
       "id": "espn:401649543",
@@ -6064,6 +6235,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/cage-warriors/events/600049963/competitions/401724936?lang=en&region=us"
     },
     {
+      "id": "espn:401805768",
+      "date": "2024-09-22T04:00:00+00:00",
+      "event": "Fury Fighting Championship 96",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5145575",
+        "5234050"
+      ],
+      "names": [
+        "John Yannis",
+        "Dimas Chapa"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600050286/competitions/401805768?lang=en&region=us"
+    },
+    {
       "id": "espn:401752438",
       "date": "2024-09-27T04:00:00+00:00",
       "event": "CFFC 136: Forest vs. Richards",
@@ -6385,6 +6575,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600049126/competitions/401731923?lang=en&region=us"
+    },
+    {
+      "id": "espn:401805769",
+      "date": "2024-12-15T05:00:00+00:00",
+      "event": "Fury Fighting Championship 99",
+      "promotion": "non_ufc",
+      "weight": "Unknown (source omitted)",
+      "athlete_ids": [
+        "5145571",
+        "5145575"
+      ],
+      "names": [
+        "Carlos Jimenez",
+        "John Yannis"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600054314/competitions/401805769?lang=en&region=us"
     },
     {
       "id": "espn:401903482",
@@ -6938,6 +7147,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600059998/competitions/401875240?lang=en&region=us"
     },
     {
+      "id": "espn:401805770",
+      "date": "2025-05-25T04:00:00+00:00",
+      "event": "Fury Fighting Championship 104",
+      "promotion": "non_ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "5123586",
+        "5145575"
+      ],
+      "names": [
+        "Nick Aguirre",
+        "John Yannis"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055359/competitions/401805770?lang=en&region=us"
+    },
+    {
       "id": "espn:401793730",
       "date": "2025-05-30T04:00:00+00:00",
       "event": "One Championship: One Friday Fights 110",
@@ -7164,6 +7392,25 @@
       "outcome": "DECISIVE",
       "method": "KO/TKO",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600055569/competitions/401812311?lang=en&region=us"
+    },
+    {
+      "id": "espn:401805802",
+      "date": "2025-08-02T22:00:00+00:00",
+      "event": "UFC Fight Night: Taira vs. Park",
+      "promotion": "ufc",
+      "weight": "Featherweight",
+      "athlete_ids": [
+        "5120304",
+        "5145575"
+      ],
+      "names": [
+        "Austin Bashi",
+        "John Yannis"
+      ],
+      "winner_id": "5120304",
+      "outcome": "DECISIVE",
+      "method": "Submission",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600054244/competitions/401805802?lang=en&region=us"
     },
     {
       "id": "espn:401819752",
@@ -8173,6 +8420,25 @@
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/other/events/600060957/competitions/401903487?lang=en&region=us"
     },
     {
+      "id": "espn:401867940",
+      "date": "2026-04-18T21:00:00+00:00",
+      "event": "UFC Fight Night: Burns vs. Malott",
+      "promotion": "ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4421489",
+        "5145575"
+      ],
+      "names": [
+        "Jamie Siraj",
+        "John Yannis"
+      ],
+      "winner_id": "5145575",
+      "outcome": "DECISIVE",
+      "method": "KO/TKO",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600058725/competitions/401867940?lang=en&region=us"
+    },
+    {
       "id": "espn:401938990",
       "date": "2026-04-25T04:00:00+00:00",
       "event": "Mexico Fight League 4",
@@ -8285,6 +8551,25 @@
       "outcome": "DECISIVE",
       "method": "Submission",
       "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600058949/competitions/401867213?lang=en&region=us"
+    },
+    {
+      "id": "espn:401874287",
+      "date": "2026-06-06T21:00:00+00:00",
+      "event": "UFC Fight Night: Muhammad vs. Bonfim",
+      "promotion": "ufc",
+      "weight": "Bantamweight",
+      "athlete_ids": [
+        "4895760",
+        "5145575"
+      ],
+      "names": [
+        "Marcus McGhee",
+        "John Yannis"
+      ],
+      "winner_id": "4895760",
+      "outcome": "DECISIVE",
+      "method": "Decision - Unanimous",
+      "source": "https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600058949/competitions/401874287?lang=en&region=us"
     },
     {
       "id": "espn:401874284",
