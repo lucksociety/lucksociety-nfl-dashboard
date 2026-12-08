@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "model": "v6",
- "generated_et": "2026-12-06 17:22",
+ "generated_et": "2026-12-07 23:22",
  "data_through": {
   "season": 2026,
   "week": 13,
-  "last_game_date": "2026-12-06"
+  "last_game_date": "2026-12-07"
  },
  "weeks": [
   {
@@ -152,7 +152,7 @@
     "2026-12-07"
    ],
    "n_games": 14,
-   "n_final": 8
+   "n_final": 14
   },
   {
    "week": 14,
