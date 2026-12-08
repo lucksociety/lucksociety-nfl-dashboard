@@ -1431,10 +1431,34 @@
   ],
   "source": "data/weeks/2026_w12.json"
  },
+ "2026_13_BUF_NE": {
+  "label": "H",
+  "scores": [
+   26,
+   24
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_CAR_MIN": {
+  "label": "H",
+  "scores": [
+   30,
+   17
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
  "2026_13_CIN_CLE": {
   "label": "H",
   "scores": [
    27,
+   10
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_DAL_SEA": {
+  "label": "H",
+  "scores": [
+   36,
    10
   ],
   "source": "data/weeks/2026_w13.json"
@@ -1452,6 +1476,14 @@
   "scores": [
    20,
    33
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_HOU_PIT": {
+  "label": "H",
+  "scores": [
+   13,
+   10
   ],
   "source": "data/weeks/2026_w13.json"
  },
@@ -1476,6 +1508,22 @@
   "scores": [
    20,
    12
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_MIA_DEN": {
+  "label": "H",
+  "scores": [
+   41,
+   10
+  ],
+  "source": "data/weeks/2026_w13.json"
+ },
+ "2026_13_PHI_ARI": {
+  "label": "H",
+  "scores": [
+   39,
+   38
   ],
   "source": "data/weeks/2026_w13.json"
  },
