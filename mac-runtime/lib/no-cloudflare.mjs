@@ -1,0 +1,2 @@
+export function forbiddenHost(host){return host==='api.cloudflare.com'||host.endsWith('.workers.dev')||host.endsWith('.pages.dev')||host.endsWith('.cloudflarestorage.com');}
+export function guardFetch(net){return async(input,init)=>{const url=new URL(typeof input==='string'||input instanceof URL?input:input.url);if(forbiddenHost(url.hostname))throw Error('Cloudflare infrastructure is disabled in the native runtime');return net(input,init);};}

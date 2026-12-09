@@ -1,0 +1,9 @@
+{
+  "name": "luck-society-mac-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.15"},
+  "scripts": {"test": "node --test test/*.test.mjs", "start": "node server.mjs", "doctor": "node scripts/doctor.mjs"},
+  "dependencies": {"discord.js": "14.26.4", "croner": "9.1.0"}
+}
