@@ -28,7 +28,8 @@ if(process.argv.includes('--stop-preview')){
   const cwd=spawnSync('/usr/sbin/lsof',['-a','-p',value,'-d','cwd','-Fn'],{encoding:'utf8'}).stdout||'';
   const folder=cwd.split('\n').find(x=>x.startsWith('n'))?.slice(1);
   const canonical=folder?await fs.realpath(folder):'';
-  if(!cmd.includes('server.mjs')||![root,path.dirname(root)].includes(canonical))throw Error('Port 8788 belongs to another process. Nothing was stopped.');
+  const parts=cmd.trim().split(/\s+/),allowedArg=canonical===root?['server.mjs',path.join(root,'server.mjs')]:canonical===path.dirname(root)?['mac-runtime/server.mjs',path.join(root,'server.mjs')]:[];
+  if(parts.length!==2||!['node',process.execPath].includes(parts[0])||!allowedArg.includes(parts[1]))throw Error('Port 8788 belongs to another process. Nothing was stopped.');
   console.log('Stopping the identified local setup preview.');process.kill(pid,'SIGTERM');
  }
  process.exit(0);
