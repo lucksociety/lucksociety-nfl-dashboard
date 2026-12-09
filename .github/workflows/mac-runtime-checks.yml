@@ -1,0 +1,25 @@
+name: Native Mac runtime checks
+on:
+  pull_request:
+    paths: ['mac-runtime/**', '.github/workflows/mac-runtime-checks.yml']
+  push:
+    branches: [main]
+    paths: ['mac-runtime/**', '.github/workflows/mac-runtime-checks.yml']
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: lucksociety/polymarket-sharp-scanner
+          path: native-polysharp-fixture
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix mac-runtime --ignore-scripts --no-audit --no-fund
+      - run: npm test --prefix mac-runtime
+        env:
+          POLYSHARP_SOURCE: ${{ github.workspace }}/native-polysharp-fixture

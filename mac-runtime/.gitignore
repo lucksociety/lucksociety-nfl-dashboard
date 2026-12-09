@@ -1,0 +1,8 @@
+node_modules/
+.state/
+*.key
+*.pem
+*.secret
+.env*
+!*.example
+scripts/keychain-helper

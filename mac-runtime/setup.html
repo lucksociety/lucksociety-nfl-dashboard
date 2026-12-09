@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Luck Society · Mac setup</title>
+<script>if(location.port==='8787')location.replace('http://127.0.0.1:8788');</script>
+<style>body{font:16px system-ui;max-width:1040px;margin:40px auto;padding:0 20px;background:#101611;color:#e9eee9}h1{font-size:28px}p{line-height:1.55;color:#bbcbbb}article{padding:18px;margin:14px 0;border:1px solid #38563b;border-radius:10px;background:#19251a}label{display:block;margin:10px 0 5px}input{box-sizing:border-box;max-width:100%;width:540px;padding:10px;background:#0b120c;color:white;border:1px solid #507656;border-radius:5px}button{cursor:pointer;padding:10px 14px;margin:10px 8px 0 0;background:#d6b953;color:#142116;border:0;border-radius:5px}button:disabled{opacity:.5;cursor:wait}pre{white-space:pre-wrap}#message{position:sticky;top:0;padding:14px;background:#263a29}a{color:#efd371}.state{font-size:14px;color:#bdd4c1}</style>
+<h1>Luck Society · Mac runtime</h1>
+<p><strong>First run “Install on this Mac.command” from Finder or Terminal.</strong> The agent preview cannot write to Keychain or install startup. Credential entry unlocks when the installed service confirms Keychain access.</p>
+<p>This page is served only on this Mac. Bot tokens are validated with Discord and stored in macOS Keychain. Enter bot tokens here, not public verification keys. Nothing is saved in chat, GitHub, or a token file.</p>
+<p>Save each app’s bot token, wait for its gateway connection, then choose “Use Mac.” That switches its existing Discord commands to this Mac. Keep the Mac awake and connected. Existing command names and channel restrictions are preserved.</p>
+<p><a href="https://discord.com/developers/applications" target="_blank" rel="noreferrer">Open Discord Developer Portal</a> · <a href="/api/status">Runtime status</a></p>
+<p>Local dashboards: <a href="/dashboard/nba/">NBA</a> · <a href="/dashboard/nhl/">NHL</a> · <a href="/dashboard/soccer/">Soccer</a> · <a href="/dashboard/nfl/">NFL</a> · <a href="/dashboard/cbb/">CBB</a> · <a href="/dashboard/tennis/">Tennis</a> · <a href="/dashboard/lol/">LoL</a> · <a href="/dashboard/polysharp/">PolySharp</a></p>
+<div id="message">Loading…</div><main id="apps"></main>
+<article><h2>LoL schedule feed</h2><label>Existing LOLESPORTS_API_KEY</label><input type="password" id="lolFeed" autocomplete="off"><br><button id="saveFeed">Save feed key to Keychain</button></article>
+<article><h2>PolySharp history and alerts</h2><p>Historical card limits and journals must be imported before live PolySharp cards or alerts are enabled. This prevents a migration from reposting old cards or resetting the daily limits.</p><label>Existing dashboard Discord webhook (optional until alerts are enabled)</label><input type="password" id="polyWebhook" autocomplete="off"><br><button id="saveWebhook">Save to Keychain</button></article>
+<article><h2>Automatic operation</h2><p>The scheduler remains off until every required app and PolySharp history migration is ready. The setup preserves your betting filters and does not create bets when data is insufficient.</p><button id="enableSchedules">Enable verified local schedules</button></article>
+<script>
+const csrf='__CSRF__';
+const el=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;};
+const message=t=>document.getElementById('message').textContent=t;
+async function api(path,body){const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Setup-Token':csrf},body:JSON.stringify(body)});const j=await r.json();if(!r.ok)throw Error(j.error||'Request failed');return j;}
+let built=false;
+async function refresh(){const status=await fetch('/api/status').then(r=>r.json());message('Mac runner: '+(status.ready?'ready':status.missing.join(' · ')));const main=document.getElementById('apps');
+ for(const id of ['lolFeed','saveFeed','polyWebhook','saveWebhook'])document.getElementById(id).disabled=status.keychainReady!==true;
+ for(const app of status.apps){let card=document.getElementById('app-'+app.key);if(!card){card=el('article');card.id='app-'+app.key;card.append(el('h2',app.commands.map(c=>'/'+c).join(' + ')));card.append(el('div','Application ID: '+app.appId));const state=el('p');state.className='state';card.append(state);
+ const token=el('input');token.type='password';token.autocomplete='off';token.id='token-'+app.key;token.placeholder='Bot token';card.append(el('label','Bot token'),token);
+ const channel=el('input');channel.id='channel-'+app.key;channel.value=app.channel;channel.placeholder='Discord channel ID';card.append(el('label','Channel for scheduled posts (and command restriction)'),channel,el('br'));
+ const save=el('button','Validate and save token');save.onclick=async()=>{save.disabled=true;try{const value=token.value;token.value='';await api('/api/credentials',{key:app.key,token:value,channel:channel.value.trim()});message('Token stored in Keychain. Waiting for Discord gateway…');}catch(e){message(e.message);}finally{save.disabled=false;await refresh();}};
+ const activate=el('button','Use Mac for this app');activate.onclick=async()=>{activate.disabled=true;try{await api('/api/activate',{key:app.key});message('This app now receives its commands on the Mac.');}catch(e){message(e.message);}finally{activate.disabled=false;await refresh();}};card.append(save,activate);main.append(card);}
+ card.querySelectorAll('input,button').forEach(e=>e.disabled=status.keychainReady!==true);
+ card.querySelector('.state').textContent=(app.active?'MAC ACTIVE · ':'')+(app.connected?'gateway connected':'gateway not connected')+(app.inGuild===false?' · not installed in Luck Society':'')+(app.credentialSaved?' · credential saved':' · token needed');
+ }
+}
+document.getElementById('saveFeed').onclick=async()=>{const input=document.getElementById('lolFeed'),key=input.value;input.value='';try{await api('/api/feed-key',{key});message('LoL feed key stored in Keychain.');}catch(e){message(e.message);}};
+document.getElementById('saveWebhook').onclick=async()=>{const input=document.getElementById('polyWebhook'),value=input.value;input.value='';try{await api('/api/webhook',{webhook:value});message('Webhook stored in Keychain.');}catch(e){message(e.message);}};
+document.getElementById('enableSchedules').onclick=async()=>{try{await api('/api/schedules',{});message('Verified local schedules enabled.');}catch(e){message(e.message);}};
+refresh();setInterval(refresh,10000);
+</script>
