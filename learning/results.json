@@ -1542,5 +1542,13 @@
    20
   ],
   "source": "data/weeks/2026_w13.json"
+ },
+ "2026_14_MIN_NE": {
+  "label": "A",
+  "scores": [
+   9,
+   10
+  ],
+  "source": "data/weeks/2026_w14.json"
  }
 }
