@@ -6,7 +6,7 @@
     "training_before": "2023-01-01",
     "calibration_before": "2024-01-01",
     "validation_before": "2024-11-01",
-    "test_before": "2026-12-11"
+    "test_before": "2026-12-12"
   },
   "candidates": {
     "elo": {
@@ -243,12 +243,12 @@
       },
       "matchup-context-v1": {
         "n": 349,
-        "log_loss": 0.9477155137252323,
+        "log_loss": 0.9477155137252342,
         "accuracy": 0.5214899713467048
       }
     },
-    "paired_log_loss_change": -0.01594544347334151,
-    "paired_event_se": 0.013183463642344984,
+    "paired_log_loss_change": -0.015945443473339732,
+    "paired_event_se": 0.013183463642345778,
     "rule": "Promote context only when development conditional method log-loss improves by more than one paired event SE; no diagnostic/test selection"
   },
   "method_diagnostic": {
@@ -257,7 +257,7 @@
     "legacy_joint_accuracy": 0.2946330777656079,
     "joint_accuracy": 0.33515881708652795
   },
-  "joint_method_log_loss": 1.5927848088447403,
+  "joint_method_log_loss": 1.59278480884474,
   "segments": {
     "Bantamweight": {
       "n": 120,
